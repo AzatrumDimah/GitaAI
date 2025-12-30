@@ -1,0 +1,2206 @@
+{
+  "tile": 2,
+  "batch_id": 1,
+  "items": [
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.33",
+        "6.17",
+        "2.14"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "14.24",
+        "6.6",
+        "2.48"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "11.32",
+        "11.12",
+        "2.13"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "11.8",
+        "7.14",
+        "11.32"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "3.35",
+        "11.33",
+        "7.19"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "3.8",
+        "18.66",
+        "11.33"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.33",
+        "2.31",
+        "10.10"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "18.66",
+        "3.30",
+        "10.10"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "16.21",
+        "2.48",
+        "11.45"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.8",
+        "3.30",
+        "3.8"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "6.17",
+        "10.10",
+        "18.66"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "6.6",
+        "3.35",
+        "11.12"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "18.66",
+        "14.24",
+        "11.33"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "11.33",
+        "11.45",
+        "7.19"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.12",
+        "14.24",
+        "7.19"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "18.66",
+        "6.6",
+        "3.8"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "11.33",
+        "11.32",
+        "10.10"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "7.19",
+        "10.10",
+        "3.8"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "7.14",
+        "3.8",
+        "3.35"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "2.31",
+        "10.10",
+        "11.12"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "3.35",
+        "11.45",
+        "16.21"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "11.12",
+        "11.8",
+        "10.10"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "7.19",
+        "16.21",
+        "2.31"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "3.8",
+        "10.10",
+        "2.13"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "16.21",
+        "11.32",
+        "11.33"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.8",
+        "7.19",
+        "7.14"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "3.35",
+        "11.45",
+        "6.17"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "11.12",
+        "11.33",
+        "2.31"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "6.6",
+        "2.48",
+        "2.31"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "2.14",
+        "11.12",
+        "3.30"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "2.13",
+        "10.10",
+        "11.32"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "2.31",
+        "7.14",
+        "14.24"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "6.6",
+        "3.35",
+        "2.31"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "14.24",
+        "10.10",
+        "7.19"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "6.17",
+        "2.48",
+        "11.45"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "14.24",
+        "16.21",
+        "3.35"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "14.24",
+        "3.35",
+        "7.14"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "3.35",
+        "11.12",
+        "6.6"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "7.19",
+        "2.14",
+        "11.33"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.12",
+        "2.13",
+        "18.66"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "2.14",
+        "7.14",
+        "7.19"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "2.31",
+        "2.48",
+        "2.13"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "7.19",
+        "2.13",
+        "2.31"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.32",
+        "7.14",
+        "18.66"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "2.31",
+        "11.33",
+        "2.13"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "3.8",
+        "2.13",
+        "3.30"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "11.12",
+        "2.13",
+        "10.10"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "2.14",
+        "11.8",
+        "16.21"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "6.6",
+        "11.8",
+        "14.24"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "2.48",
+        "7.14",
+        "16.21"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "7.14",
+        "2.48",
+        "14.24"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "6.6",
+        "2.14",
+        "7.19"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "16.21",
+        "18.66",
+        "11.32"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "14.24",
+        "7.19",
+        "2.31"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "2.48",
+        "11.8",
+        "2.31"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "2.13",
+        "14.24",
+        "3.35"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "6.17",
+        "3.35",
+        "16.21"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "2.13",
+        "3.30",
+        "3.35"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "16.21",
+        "2.48",
+        "11.33"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "2.14",
+        "2.48",
+        "3.8"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "6.6",
+        "7.14",
+        "11.32"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "11.33",
+        "11.12",
+        "3.8"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "2.14",
+        "11.8",
+        "11.12"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.33",
+        "6.6",
+        "2.31"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "2.14",
+        "10.10",
+        "3.8"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "14.24",
+        "11.12",
+        "16.21"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "2.13",
+        "16.21",
+        "2.31"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "6.17",
+        "7.14",
+        "14.24"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "14.24",
+        "7.14",
+        "2.31"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "6.17",
+        "11.12",
+        "16.21"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "2.14",
+        "2.48",
+        "11.32"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "16.21",
+        "11.12",
+        "11.8"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "3.35",
+        "14.24",
+        "7.19"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "6.6",
+        "11.33",
+        "11.12"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "3.8",
+        "10.10",
+        "16.21"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "2.13",
+        "11.32",
+        "7.19"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "7.19",
+        "16.21",
+        "3.8"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "2.31",
+        "2.48",
+        "6.17"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "2.14",
+        "6.17",
+        "7.14"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "3.35",
+        "10.10",
+        "16.21"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "2.13",
+        "7.14",
+        "2.48"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "11.33",
+        "11.8",
+        "14.24"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "3.30",
+        "11.12",
+        "2.48"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "11.45",
+        "7.14",
+        "2.48"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "7.19",
+        "14.24",
+        "11.32"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "2.14",
+        "11.32",
+        "6.6"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "11.32",
+        "3.35",
+        "11.45"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "7.19",
+        "18.66",
+        "14.24"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "16.21",
+        "7.19",
+        "2.13"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "7.19",
+        "2.14",
+        "11.8"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.33",
+        "16.21",
+        "2.13"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "3.30",
+        "11.8",
+        "14.24"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "11.45",
+        "3.8",
+        "3.30"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "6.6",
+        "14.24",
+        "11.32"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "11.8",
+        "16.21",
+        "6.6"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "11.12",
+        "3.35",
+        "2.31"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "10.10",
+        "7.19",
+        "3.30"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "6.6",
+        "11.33",
+        "11.32"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "11.12",
+        "2.14",
+        "3.8"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "16.21",
+        "14.24",
+        "2.48"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "2.48",
+        "11.45",
+        "2.13"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "11.45",
+        "7.19",
+        "3.35"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "14.24",
+        "6.17",
+        "11.45"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "2.14",
+        "7.19",
+        "3.30"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.32",
+        "3.35",
+        "2.14"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "10.10",
+        "3.30",
+        "11.33"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "10.10",
+        "16.21",
+        "2.31"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "7.19",
+        "3.8",
+        "11.33"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "11.8",
+        "11.32",
+        "6.17"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "11.32",
+        "10.10",
+        "7.14"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "7.14",
+        "3.35",
+        "3.8"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.8",
+        "11.33",
+        "10.10"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "11.12",
+        "2.14",
+        "2.13"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "10.10",
+        "7.19",
+        "11.33"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "3.8",
+        "2.13",
+        "11.32"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "18.66",
+        "14.24",
+        "16.21"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "14.24",
+        "3.8",
+        "11.33"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "2.14",
+        "3.30",
+        "16.21"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "2.48",
+        "3.8",
+        "2.14"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "11.12",
+        "3.35",
+        "11.45"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.33",
+        "7.14",
+        "11.12"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "11.33",
+        "2.48",
+        "3.8"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.12",
+        "11.8",
+        "11.45"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "16.21",
+        "18.66",
+        "14.24"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "2.31",
+        "3.35",
+        "11.45"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "2.14",
+        "2.31",
+        "6.6"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.12",
+        "2.13",
+        "2.48"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.45",
+        "10.10",
+        "7.14"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "2.13",
+        "16.21",
+        "11.45"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "3.8",
+        "11.8",
+        "7.14"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "6.17",
+        "2.48",
+        "14.24"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "16.21",
+        "11.12",
+        "2.31"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "16.21",
+        "6.6",
+        "7.14"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "6.6",
+        "3.35",
+        "10.10"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "6.17",
+        "2.14",
+        "11.32"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "2.31",
+        "3.35",
+        "2.14"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "11.12",
+        "7.14",
+        "2.13"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "7.19",
+        "2.31",
+        "16.21"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "2.13",
+        "16.21",
+        "3.35"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "11.12",
+        "3.35",
+        "2.14"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "14.24",
+        "3.8",
+        "11.32"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "6.17",
+        "10.10",
+        "7.19"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "7.14",
+        "16.21",
+        "3.35"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "10.10",
+        "3.8",
+        "3.35"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "11.12",
+        "11.45",
+        "14.24"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "11.32",
+        "3.8",
+        "3.30"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "3.8",
+        "11.12",
+        "3.35"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "3.30",
+        "6.17",
+        "11.45"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "6.6",
+        "11.8",
+        "3.30"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "18.66",
+        "2.48",
+        "11.33"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "3.30",
+        "18.66",
+        "7.19"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "7.19",
+        "2.31",
+        "3.8"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "7.14",
+        "7.19",
+        "11.33"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.45",
+        "2.48",
+        "18.66"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "14.24",
+        "11.33",
+        "2.31"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "2.31",
+        "11.32",
+        "16.21"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "2.48",
+        "11.45",
+        "11.32"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "7.19",
+        "11.12",
+        "2.13"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "11.12",
+        "3.8",
+        "2.31"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "11.8",
+        "2.13",
+        "7.14"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "7.14",
+        "14.24",
+        "16.21"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "2.31",
+        "11.8",
+        "11.32"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "3.8",
+        "2.14",
+        "6.17"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "16.21",
+        "7.19",
+        "11.12"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "3.35",
+        "10.10",
+        "2.31"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "2.31",
+        "11.12",
+        "2.14"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "18.66",
+        "2.48",
+        "2.13"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "11.33",
+        "6.17",
+        "2.14"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "6.6",
+        "2.13",
+        "16.21"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.33",
+        "6.6",
+        "3.30"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "11.32",
+        "6.6",
+        "11.12"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "11.32",
+        "2.31",
+        "18.66"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "7.19",
+        "3.8",
+        "7.14"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "2.13",
+        "11.45",
+        "6.17"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "7.14",
+        "18.66",
+        "14.24"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "3.35",
+        "11.32",
+        "18.66"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "18.66",
+        "2.13",
+        "10.10"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "11.45",
+        "6.6",
+        "7.19"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "11.32",
+        "7.14",
+        "2.31"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "11.12",
+        "11.33",
+        "10.10"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "2.31",
+        "2.14",
+        "7.19"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "6.6",
+        "2.48",
+        "2.31"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "6.6",
+        "11.12",
+        "6.17"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "11.33",
+        "14.24",
+        "2.31"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am trying to accept lessons that arrived too late",
+      "verses": [
+        "10.10",
+        "11.8",
+        "2.13"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "3.30",
+        "11.12",
+        "6.17"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "18.66",
+        "3.8",
+        "7.14"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after my values were quietly challenged",
+      "verses": [
+        "11.33",
+        "6.17",
+        "10.10"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to integrate a difficult truth about myself",
+      "verses": [
+        "18.66",
+        "2.13",
+        "2.48"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "16.21",
+        "14.24",
+        "11.32"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am rethinking choices that shaped my current situation",
+      "verses": [
+        "6.6",
+        "2.31",
+        "16.21"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "16.21",
+        "11.33",
+        "11.8"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "11.45",
+        "3.30",
+        "6.17"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "6.6",
+        "10.10",
+        "3.35"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel conflicted after recognizing my own contradictions",
+      "verses": [
+        "14.24",
+        "2.31",
+        "3.30"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel shaken after understanding consequences I had ignored",
+      "verses": [
+        "3.35",
+        "6.17",
+        "11.45"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am questioning beliefs that once felt absolutely certain",
+      "verses": [
+        "11.8",
+        "11.32",
+        "2.31"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled by a realization that changed how I see myself",
+      "verses": [
+        "2.48",
+        "3.8",
+        "11.45"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am learning that clarity often arrives through discomfort",
+      "verses": [
+        "2.48",
+        "3.30",
+        "18.66"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how limited my perspective was",
+      "verses": [
+        "3.35",
+        "6.6",
+        "3.8"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    }
+  ]
+}

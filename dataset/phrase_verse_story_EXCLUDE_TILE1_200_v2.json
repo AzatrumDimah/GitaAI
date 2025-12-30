@@ -1,0 +1,2306 @@
+{
+  "tile": "exclude_tile1",
+  "batch_id": 2,
+  "items": [
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "2.15",
+        "6.9"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "17.17",
+        "18.19",
+        "5.7",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "16.6",
+        "6.23",
+        "4.39"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "13.27",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "2.41",
+        "10.9",
+        "9.1"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "15.10",
+        "17.11",
+        "9.34",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "6.3",
+        "6.25",
+        "15.8"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "17.20",
+        "4.33",
+        "16.18"
+      ],
+      "stories": [
+        "Balarama_River",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "18.58",
+        "1.31",
+        "12.18",
+        "14.19"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "7.18",
+        "8.6",
+        "18.73",
+        "4.10"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "12.19",
+        "6.3"
+      ],
+      "stories": [
+        "Krishna_Akrura",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "18.63",
+        "6.29"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "2.65",
+        "18.73",
+        "18.71",
+        "18.65"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "6.23",
+        "17.3",
+        "2.15",
+        "7.17"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "13.11",
+        "16.5",
+        "6.25",
+        "10.36"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "7.18",
+        "9.27",
+        "3.9"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.26",
+        "18.65"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "13.27",
+        "6.8",
+        "13.11",
+        "9.34"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "5.22",
+        "3.33",
+        "9.30",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "18.61",
+        "5.12"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "12.19",
+        "17.17"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "10.4",
+        "4.41",
+        "18.59",
+        "18.26"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "1.31",
+        "15.8",
+        "18.48",
+        "12.19"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "18.64",
+        "8.6"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "9.34",
+        "6.32",
+        "16.10",
+        "6.3"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "18.57",
+        "4.39"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "2.56",
+        "4.20",
+        "2.41",
+        "6.29"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "4.17",
+        "18.37"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "4.41",
+        "15.10",
+        "5.22"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "18.71",
+        "2.39",
+        "6.10"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "9.34",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.52",
+        "9.27",
+        "5.18"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "12.4",
+        "18.65"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "15.10",
+        "15.5"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "18.57",
+        "2.41",
+        "4.10",
+        "15.8"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "18.48",
+        "7.18",
+        "18.73",
+        "18.53"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "4.33",
+        "18.55",
+        "5.7",
+        "18.19"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "6.8",
+        "2.39",
+        "3.9"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "18.58",
+        "18.55"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "2.15",
+        "18.58",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Akrura",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "9.34",
+        "6.10",
+        "4.20",
+        "17.20"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "16.5",
+        "2.56",
+        "18.58",
+        "2.39"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "6.10",
+        "13.27",
+        "18.53",
+        "4.33"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.58",
+        "18.54"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "2.15",
+        "5.7",
+        "5.18",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "4.20",
+        "9.30"
+      ],
+      "stories": [
+        "Krishna_Akrura",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "4.17",
+        "2.15",
+        "18.32",
+        "9.1"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "5.18",
+        "5.22"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "4.39",
+        "17.20",
+        "2.41",
+        "5.8"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.63",
+        "5.12",
+        "6.10"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "5.23",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.19",
+        "18.51",
+        "10.36",
+        "3.27"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "18.73",
+        "17.11",
+        "6.23"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "6.32",
+        "5.7"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "18.58",
+        "12.19",
+        "6.29"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "9.26",
+        "7.18",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.53",
+        "18.32",
+        "17.11"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.71",
+        "14.19",
+        "3.20"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "2.56",
+        "4.41"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "12.19",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "15.3",
+        "6.8",
+        "18.59",
+        "6.9"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "5.7",
+        "9.30"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.57",
+        "4.10",
+        "18.50",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "2.39",
+        "12.19",
+        "12.6",
+        "6.8"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "13.29",
+        "3.33",
+        "18.61",
+        "5.22"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "18.36",
+        "18.56",
+        "5.23",
+        "17.20"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "9.26",
+        "15.8",
+        "18.57",
+        "13.29"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "15.10",
+        "2.56"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "6.9",
+        "10.36",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.65",
+        "3.16",
+        "6.29",
+        "18.54"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "2.44",
+        "6.8",
+        "15.3",
+        "3.27"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "18.65",
+        "4.41"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "18.58",
+        "6.29",
+        "5.8"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "16.18",
+        "6.9"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.54",
+        "18.65",
+        "18.60",
+        "18.72"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "5.8",
+        "15.10"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "6.8",
+        "6.3",
+        "18.35",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "5.8",
+        "6.10"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "18.26",
+        "18.59",
+        "15.3",
+        "16.5"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.23",
+        "18.55",
+        "3.9"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "8.3",
+        "9.30",
+        "2.15",
+        "18.73"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "3.9",
+        "18.73",
+        "18.36"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.33",
+        "18.55"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "7.17",
+        "12.19"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.51",
+        "13.7",
+        "3.9",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "15.8",
+        "12.18"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "12.19",
+        "4.33",
+        "18.32",
+        "1.31"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "6.8",
+        "6.25",
+        "18.64",
+        "18.63"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "18.48",
+        "18.52"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "14.19",
+        "17.11",
+        "18.56",
+        "9.34"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "10.11",
+        "18.60"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "9.34",
+        "5.8",
+        "6.25",
+        "18.32"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "4.10",
+        "18.32"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "12.19",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "2.40",
+        "17.3"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "14.19",
+        "18.73",
+        "3.33",
+        "16.5"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "4.17",
+        "16.6",
+        "18.51"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "18.37",
+        "18.23",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "17.20",
+        "4.20",
+        "7.17",
+        "8.3"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "6.9",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "18.32",
+        "18.64",
+        "12.6"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "18.26",
+        "18.72",
+        "12.6",
+        "18.65"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "6.3",
+        "15.10"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "3.27",
+        "3.33",
+        "18.49"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "2.39",
+        "18.72"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.57",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "12.19",
+        "6.32"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "4.17",
+        "10.4",
+        "2.15"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "18.55",
+        "18.64"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "16.10",
+        "5.25"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "3.43",
+        "7.17",
+        "9.30"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "2.56",
+        "4.39"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "2.40",
+        "12.6"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "10.4",
+        "4.20"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "8.3",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "18.72",
+        "18.35"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "10.4",
+        "6.3"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "18.50",
+        "15.10",
+        "5.8"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "12.19",
+        "17.3",
+        "17.14",
+        "18.61"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "16.10",
+        "6.32",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "1.39",
+        "13.24",
+        "12.19"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "4.17",
+        "2.15",
+        "12.18"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.26",
+        "7.27",
+        "18.19"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "16.6",
+        "18.73",
+        "8.6",
+        "6.32"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "2.44",
+        "10.9"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "1.31",
+        "2.39"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "17.11",
+        "17.3",
+        "3.42"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "18.60",
+        "2.41",
+        "6.23",
+        "17.20"
+      ],
+      "stories": [
+        "Balarama_River",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.23",
+        "18.35"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "1.31",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "5.25",
+        "6.3",
+        "16.6"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "5.7",
+        "10.36",
+        "12.6"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "16.18",
+        "6.32",
+        "18.60",
+        "3.20"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "12.19",
+        "18.17",
+        "5.18"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "3.20",
+        "4.17",
+        "12.6"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "2.56",
+        "16.5",
+        "4.20",
+        "3.27"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "5.25",
+        "18.55",
+        "18.64"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "6.9",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "18.17",
+        "17.17"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "2.56",
+        "2.15"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.37",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.37",
+        "3.20",
+        "6.32"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "18.33",
+        "12.4",
+        "18.17"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "18.64",
+        "18.59",
+        "18.61",
+        "5.12"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "5.25",
+        "18.50",
+        "7.15",
+        "18.63"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "10.4",
+        "18.52",
+        "13.27",
+        "18.32"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "18.55",
+        "2.40",
+        "3.20"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "8.6",
+        "18.48",
+        "16.5",
+        "9.1"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "10.9",
+        "18.37",
+        "15.10",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "6.32",
+        "14.19",
+        "12.18"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "1.31",
+        "18.58",
+        "14.3",
+        "10.11"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "1.39",
+        "18.58",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "9.34",
+        "15.5",
+        "4.33",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "1.39",
+        "9.27",
+        "17.14",
+        "18.52"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "17.11",
+        "18.23",
+        "18.36"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "4.33",
+        "18.73"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "18.61",
+        "18.53",
+        "16.10",
+        "5.22"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "10.4",
+        "18.50",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.65",
+        "1.39"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "15.10",
+        "13.7",
+        "18.63",
+        "3.42"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "13.27",
+        "18.49",
+        "18.55",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "13.29",
+        "9.1"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "3.27",
+        "18.60",
+        "18.72",
+        "18.57"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "6.23",
+        "10.9",
+        "12.4"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.61",
+        "4.41"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "9.1",
+        "18.56",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "18.57",
+        "12.6"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "18.50",
+        "10.11"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "18.57",
+        "10.4",
+        "2.15",
+        "18.53"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "1.39",
+        "17.20"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "5.7",
+        "6.25",
+        "18.19"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "10.11",
+        "18.61",
+        "9.1",
+        "4.10"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "18.32",
+        "12.19",
+        "9.30"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "12.19",
+        "2.65",
+        "10.36",
+        "18.51"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "2.65",
+        "4.33",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "7.18",
+        "18.33",
+        "15.10"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "18.55",
+        "4.39",
+        "9.34"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "16.6",
+        "7.16",
+        "3.27"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "7.16",
+        "15.8",
+        "16.6"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "13.29",
+        "17.14",
+        "18.19",
+        "5.22"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy sitting with truths that offer no relief",
+      "verses": [
+        "18.61",
+        "9.34",
+        "5.7"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "7.17",
+        "2.65"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.56",
+        "4.33",
+        "3.7",
+        "12.19"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "13.27",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "18.26",
+        "18.64"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "18.36",
+        "18.61",
+        "6.32"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am discovering resilience beyond reassurance",
+      "verses": [
+        "5.8",
+        "18.55",
+        "18.58",
+        "3.20"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "8.3",
+        "5.22"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel stripped of certainty and forced to see things honestly",
+      "verses": [
+        "18.65",
+        "14.3"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "3.7",
+        "2.15",
+        "5.18"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "5.8",
+        "18.52",
+        "1.39",
+        "2.40"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel exposed without emotional shortcuts guiding me",
+      "verses": [
+        "18.26",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "4.33",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "18.17",
+        "6.25",
+        "5.22",
+        "17.17"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am realizing that ease was never the same as truth",
+      "verses": [
+        "3.36",
+        "8.3"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled as old explanations stop working",
+      "verses": [
+        "3.36",
+        "18.61",
+        "18.56"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am uncomfortable without the familiar answers I trusted",
+      "verses": [
+        "8.6",
+        "18.64",
+        "12.19",
+        "2.41"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by questions that do not comfort me",
+      "verses": [
+        "17.3",
+        "18.55",
+        "1.39",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am learning to endure doubt without rushing to resolve it",
+      "verses": [
+        "2.65",
+        "18.59"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am facing realities that demand maturity not comfort",
+      "verses": [
+        "7.17",
+        "4.17",
+        "15.8",
+        "2.39"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    }
+  ]
+}

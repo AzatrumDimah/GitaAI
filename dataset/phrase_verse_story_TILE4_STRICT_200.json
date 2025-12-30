@@ -1,0 +1,2313 @@
+{
+  "tile": 4,
+  "batch_id": 1,
+  "items": [
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "2.15",
+        "18.62",
+        "18.65",
+        "12.18"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "10.11",
+        "14.3",
+        "7.18",
+        "3.16"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "18.49",
+        "3.43",
+        "3.36"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.56",
+        "9.26",
+        "16.18",
+        "18.62"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "3.42",
+        "5.25",
+        "3.36",
+        "7.15"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "13.11",
+        "9.30",
+        "3.20"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "3.16",
+        "7.27",
+        "10.36",
+        "18.48"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "3.16",
+        "6.9",
+        "5.23",
+        "7.18"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "10.36",
+        "14.19"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "3.36",
+        "13.11",
+        "12.18",
+        "3.9"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "13.29",
+        "17.20",
+        "4.17"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "18.26",
+        "18.54"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "12.4",
+        "18.32",
+        "9.27"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "17.11",
+        "3.20",
+        "3.36",
+        "8.3"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "18.61",
+        "18.73",
+        "7.18"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "3.33",
+        "2.56",
+        "12.6",
+        "10.9"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "2.39",
+        "3.33",
+        "18.71"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "7.18",
+        "7.27",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "15.5",
+        "15.8",
+        "18.72",
+        "18.52"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "12.19",
+        "5.8"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "8.3",
+        "4.10",
+        "18.49",
+        "18.54"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "15.3",
+        "4.10"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "7.18",
+        "3.43",
+        "1.31",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "2.41",
+        "18.17",
+        "6.32"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "5.7",
+        "18.72",
+        "9.27",
+        "7.18"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "2.39",
+        "6.32",
+        "18.35",
+        "18.32"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "10.36",
+        "10.11",
+        "18.60"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "13.24",
+        "5.7",
+        "6.32",
+        "10.11"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "18.37",
+        "17.3"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "12.19",
+        "18.73"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "4.41",
+        "8.3",
+        "2.40"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "17.11",
+        "9.27"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "6.32",
+        "5.23",
+        "16.6",
+        "4.39"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "5.8",
+        "13.29",
+        "5.23"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "7.15",
+        "12.19",
+        "5.18"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "9.26",
+        "18.63",
+        "2.65"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "13.11",
+        "9.26",
+        "1.31"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "4.17",
+        "18.19",
+        "18.61"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "3.16",
+        "18.71"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "18.49",
+        "9.34",
+        "3.43",
+        "17.3"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "16.6",
+        "14.19",
+        "2.56",
+        "1.39"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "14.19",
+        "18.56",
+        "6.25",
+        "3.42"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "10.36",
+        "17.11",
+        "2.56",
+        "18.48"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "18.71",
+        "4.17",
+        "18.58"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "9.30",
+        "18.61",
+        "13.11",
+        "3.33"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.17",
+        "18.52"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "3.9",
+        "4.41",
+        "2.65",
+        "13.11"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "5.23",
+        "9.27"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "17.20",
+        "18.62"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "9.27",
+        "2.39",
+        "18.62"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "5.25",
+        "6.23",
+        "4.33"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "14.3",
+        "2.44",
+        "18.62",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "18.65",
+        "4.33",
+        "17.3"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "7.17",
+        "2.44"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "5.25",
+        "1.31",
+        "18.56",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "12.19",
+        "3.9"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "3.20",
+        "18.52",
+        "5.8"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.26",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "4.33",
+        "1.31"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "17.11",
+        "8.3"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "10.36",
+        "2.39"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "18.63",
+        "7.16"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "17.14",
+        "3.9",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "2.15",
+        "15.3",
+        "13.11",
+        "5.18"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "2.64",
+        "3.9",
+        "9.26"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "10.9",
+        "18.61"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "6.32",
+        "18.56",
+        "18.61",
+        "9.1"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "18.56",
+        "18.58",
+        "4.39",
+        "1.31"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "15.5",
+        "3.7"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "9.30",
+        "13.7",
+        "18.61",
+        "5.7"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "15.3",
+        "18.73"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "18.51",
+        "6.25",
+        "6.10",
+        "18.73"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "13.27",
+        "18.55"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "13.7",
+        "18.64",
+        "3.42",
+        "6.25"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "7.18",
+        "14.3",
+        "3.42"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.72",
+        "18.58",
+        "18.73"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "3.42",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.53",
+        "4.41"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "10.9",
+        "18.60",
+        "6.10",
+        "13.7"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "18.56",
+        "18.59",
+        "18.65",
+        "7.17"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "18.36",
+        "1.39"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "9.30",
+        "14.3"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "4.17",
+        "18.55"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "18.23",
+        "6.9",
+        "4.41"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "2.64",
+        "8.3"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "7.15",
+        "4.17",
+        "4.20",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "9.30",
+        "1.39",
+        "7.27"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "6.3",
+        "16.18"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "2.44",
+        "18.65",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "8.3",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "18.57",
+        "7.17"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "15.3",
+        "18.52",
+        "13.29",
+        "3.33"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "3.16",
+        "12.6"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "13.7",
+        "3.36",
+        "3.20",
+        "18.57"
+      ],
+      "stories": [
+        "Balarama_River",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "18.63",
+        "15.8",
+        "5.8",
+        "17.11"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "3.36",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.51",
+        "8.6",
+        "16.6"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "17.3",
+        "16.6",
+        "5.8",
+        "18.35"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "5.22",
+        "18.60",
+        "18.57",
+        "5.12"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "3.16",
+        "4.20",
+        "12.19",
+        "18.57"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "5.12",
+        "3.9",
+        "18.48"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "16.10",
+        "18.59",
+        "1.39",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "12.6",
+        "7.27",
+        "18.53",
+        "18.62"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "15.5",
+        "17.17",
+        "7.16",
+        "5.25"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "7.18",
+        "17.20"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "18.73",
+        "14.3",
+        "18.49",
+        "18.63"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "2.64",
+        "17.14",
+        "5.23"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.64",
+        "8.3",
+        "4.20"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "15.3",
+        "17.14",
+        "2.56",
+        "6.8"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "18.56",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "5.7",
+        "18.37",
+        "4.39"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "17.17",
+        "14.19",
+        "18.19"
+      ],
+      "stories": [
+        "Krishna_Akrura",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.51",
+        "3.27"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "2.44",
+        "18.37"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "7.15",
+        "18.26",
+        "17.20"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "6.10",
+        "18.65"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "5.22",
+        "5.7",
+        "15.5"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "18.72",
+        "17.17"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "18.72",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "7.17",
+        "18.56"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "2.64",
+        "6.10"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "7.18",
+        "18.54"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "13.7",
+        "18.58",
+        "18.60",
+        "9.27"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "3.27",
+        "18.53"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.53",
+        "18.49",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "9.30",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "1.31",
+        "5.18",
+        "10.11"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "5.7",
+        "10.11",
+        "4.39"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "5.8",
+        "10.36"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "5.23",
+        "16.18",
+        "14.3",
+        "10.36"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "13.27",
+        "18.56"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "18.52",
+        "18.23",
+        "3.9"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "18.71",
+        "16.5"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "12.18",
+        "6.23",
+        "16.6",
+        "9.1"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "4.41",
+        "18.19",
+        "2.40",
+        "5.25"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "13.24",
+        "8.3",
+        "1.39"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "17.20",
+        "18.59"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "18.33",
+        "4.20",
+        "10.11"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "16.10",
+        "18.50",
+        "18.32"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "5.7",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "7.18",
+        "2.56"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "18.35",
+        "2.15"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "7.15",
+        "9.34",
+        "9.1"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "4.33",
+        "3.7"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "2.56",
+        "18.51"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "9.27",
+        "2.44",
+        "18.73",
+        "2.56"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "6.32",
+        "18.56",
+        "15.3",
+        "3.9"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "5.23",
+        "12.19"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "18.36",
+        "8.3",
+        "18.23",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "15.5",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "5.22",
+        "18.54",
+        "12.18",
+        "18.23"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "4.41",
+        "6.29",
+        "18.17"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "18.60",
+        "3.16",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "10.36",
+        "17.14",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "4.10",
+        "18.63",
+        "12.18"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "6.32",
+        "15.3",
+        "16.5"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "18.65",
+        "6.23",
+        "12.6",
+        "13.7"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "5.7",
+        "18.50",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "18.54",
+        "18.33",
+        "18.61",
+        "1.39"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "5.7",
+        "6.25",
+        "6.29",
+        "9.27"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "17.17",
+        "4.20",
+        "5.22",
+        "3.42"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "17.14",
+        "10.9"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "6.3",
+        "18.61"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "18.26",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "12.18",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "18.63",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "5.12",
+        "2.56",
+        "9.26",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "1.31",
+        "10.11",
+        "14.3",
+        "3.33"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "6.3",
+        "14.19",
+        "2.65"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "16.5",
+        "13.24",
+        "5.18",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "15.3",
+        "1.39",
+        "2.15",
+        "4.10"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "17.3",
+        "5.22",
+        "18.62"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "15.10",
+        "18.60"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "4.17",
+        "5.8",
+        "18.71",
+        "18.17"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "9.34",
+        "8.3",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel lost between acceptance and resistance",
+      "verses": [
+        "17.11",
+        "13.29",
+        "5.22",
+        "2.44"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "7.18",
+        "4.10"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "3.42",
+        "18.49",
+        "15.8"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "18.51",
+        "18.59",
+        "12.19",
+        "6.9"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "8.3",
+        "15.8",
+        "18.50"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "8.3",
+        "12.18"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "9.26",
+        "4.10",
+        "18.56"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "13.7",
+        "12.18",
+        "12.19"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "15.5",
+        "6.9",
+        "5.23"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "2.56",
+        "13.11",
+        "18.58"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "5.7",
+        "15.5",
+        "7.27",
+        "13.29"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "15.10",
+        "3.7",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "6.10",
+        "5.8",
+        "5.22"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel uneasy realizing how temporary my struggles are",
+      "verses": [
+        "18.64",
+        "9.1",
+        "6.8",
+        "6.9"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel confused after realizing my assumptions about life were incomplete",
+      "verses": [
+        "6.8",
+        "1.39"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am struggling to understand a truth that feels uncomfortable",
+      "verses": [
+        "17.17",
+        "4.20"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "15.8",
+        "18.73",
+        "14.3",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "5.18",
+        "6.10"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "6.23",
+        "10.9",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after noticing patterns I ignored before",
+      "verses": [
+        "17.20",
+        "9.34",
+        "18.48"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am questioning my identity after recent changes",
+      "verses": [
+        "18.19",
+        "3.9",
+        "18.35",
+        "9.27"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am learning that certainty often dissolves with reflection",
+      "verses": [
+        "9.26",
+        "18.60"
+      ],
+      "stories": [
+        "Balarama_River",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am sitting with questions that have no immediate answers",
+      "verses": [
+        "9.26",
+        "18.35"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel disoriented after understanding consequences of my actions",
+      "verses": [
+        "6.25",
+        "9.30",
+        "5.18",
+        "12.6"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am trying to find balance between effort and surrender",
+      "verses": [
+        "5.18",
+        "18.33",
+        "2.56",
+        "3.27"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    }
+  ]
+}

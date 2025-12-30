@@ -1,0 +1,2275 @@
+{
+  "tile": "exclude_tile1",
+  "batch_id": 6,
+  "items": [
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "3.42",
+        "18.35"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "6.32",
+        "6.3"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.49",
+        "13.11",
+        "6.25",
+        "3.42"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "18.48",
+        "18.52",
+        "10.9",
+        "14.19"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "2.44",
+        "18.35",
+        "5.25"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "16.10",
+        "18.37",
+        "7.16"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "2.44",
+        "2.15"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "6.3",
+        "8.6"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "9.1",
+        "18.62"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "4.17",
+        "6.25"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "2.40",
+        "17.17"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "18.48",
+        "7.17",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "5.25",
+        "18.60",
+        "6.32"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "9.30",
+        "18.52"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "9.26",
+        "13.24"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "18.62",
+        "18.19"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "12.19",
+        "1.31",
+        "10.9"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "18.57",
+        "18.72",
+        "4.10",
+        "18.19"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "7.16",
+        "18.55",
+        "6.25"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "9.1",
+        "18.17"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "18.57",
+        "5.7"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "18.73",
+        "18.37",
+        "15.10"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "16.5",
+        "3.20",
+        "18.23",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "15.8",
+        "13.11"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.35",
+        "18.32",
+        "15.3",
+        "3.33"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "5.7",
+        "16.5",
+        "5.12",
+        "4.39"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "13.27",
+        "1.31"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "18.73",
+        "12.4",
+        "18.63",
+        "6.23"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "2.44",
+        "2.39",
+        "18.63",
+        "2.15"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "17.20",
+        "12.18",
+        "3.42"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.36",
+        "7.15"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "14.19",
+        "15.3"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "4.10",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.37",
+        "12.4",
+        "14.19",
+        "2.44"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "6.29",
+        "10.11",
+        "9.27",
+        "15.3"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "5.18",
+        "18.64",
+        "9.27",
+        "13.11"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "3.27",
+        "18.36"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "15.10",
+        "16.6"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "9.1",
+        "6.8",
+        "15.10"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "4.17",
+        "13.24",
+        "3.16"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "3.42",
+        "18.56"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "10.4",
+        "5.22",
+        "7.16",
+        "18.73"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "3.33",
+        "18.64"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "2.64",
+        "9.30",
+        "3.27"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "2.15",
+        "10.36"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "2.56",
+        "14.3",
+        "5.12",
+        "4.17"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "12.6",
+        "4.20",
+        "18.53"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "16.6",
+        "5.18",
+        "18.56"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "18.62",
+        "5.25",
+        "7.27",
+        "12.18"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "18.73",
+        "4.41",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "18.64",
+        "3.33"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "10.9",
+        "6.23",
+        "18.61",
+        "15.3"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "8.3",
+        "3.9",
+        "10.11",
+        "16.18"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "18.53",
+        "12.6",
+        "10.9"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "18.72",
+        "15.8"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "18.61",
+        "18.54",
+        "7.18"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "3.42",
+        "18.59",
+        "9.30",
+        "5.22"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "17.20",
+        "14.3"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "2.65",
+        "6.29"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "16.10",
+        "5.12"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "13.24",
+        "2.44",
+        "6.23",
+        "12.19"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "12.6",
+        "5.18"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "9.26",
+        "3.9",
+        "3.20",
+        "18.37"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "18.58",
+        "18.54"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "3.27",
+        "6.9",
+        "13.29",
+        "18.49"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "18.17",
+        "2.40"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "13.27",
+        "18.55",
+        "12.4",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "5.12",
+        "18.59"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "15.3",
+        "2.64",
+        "16.6"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "3.36",
+        "3.33"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "6.29",
+        "12.4",
+        "18.72",
+        "3.36"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "18.54",
+        "18.65",
+        "10.11",
+        "2.39"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "4.17",
+        "2.65"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "18.56",
+        "18.58"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "2.41",
+        "3.20"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "1.39",
+        "12.6",
+        "14.3",
+        "6.23"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "14.3",
+        "15.3"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "7.18",
+        "13.29"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "10.4",
+        "2.39"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "17.20",
+        "2.44",
+        "18.33",
+        "18.17"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "5.23",
+        "18.26",
+        "13.24"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "16.5",
+        "13.7"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "2.40",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "3.20",
+        "14.19",
+        "6.23"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "1.31",
+        "5.18",
+        "18.57",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "2.41",
+        "10.11",
+        "4.39"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "4.33",
+        "18.60",
+        "3.20"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "18.73",
+        "2.44",
+        "16.6"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "10.36",
+        "3.42",
+        "18.62",
+        "3.33"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "17.3",
+        "12.6"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "10.9",
+        "1.39"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "5.18",
+        "12.4",
+        "10.9"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "9.1",
+        "5.25",
+        "18.23"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "2.15",
+        "18.61",
+        "5.8"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "15.8",
+        "9.34",
+        "10.4",
+        "10.36"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "18.49",
+        "15.5",
+        "5.7",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "10.11",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "4.20",
+        "17.3",
+        "15.10",
+        "2.65"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "18.52",
+        "18.73",
+        "7.18",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "12.6",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "18.56",
+        "12.6",
+        "3.33",
+        "5.12"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "6.23",
+        "4.41"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "6.32",
+        "6.23",
+        "3.20"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "18.62",
+        "18.73"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "13.24",
+        "18.72",
+        "4.17",
+        "2.64"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "15.3",
+        "5.7"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "2.44",
+        "14.19",
+        "8.3"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "18.60",
+        "6.32",
+        "3.43"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "3.27",
+        "6.23",
+        "10.9",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "7.18",
+        "6.29",
+        "18.73",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "3.43",
+        "3.27"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "16.5",
+        "3.43",
+        "12.4"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "3.43",
+        "1.39"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "7.18",
+        "18.72"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "4.41",
+        "5.23"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "13.11",
+        "6.32",
+        "3.43"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "3.27",
+        "2.39",
+        "6.8"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "13.24",
+        "2.15"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "3.20",
+        "18.61",
+        "5.18"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "18.53",
+        "3.33",
+        "18.65"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "4.20",
+        "5.23",
+        "4.33",
+        "8.3"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "7.27",
+        "13.7",
+        "16.6"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "8.6",
+        "6.10"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "17.14",
+        "18.19",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "12.4",
+        "5.25",
+        "8.3",
+        "18.62"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "12.6",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "18.17",
+        "12.6",
+        "4.39",
+        "10.9"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "9.1",
+        "12.4",
+        "18.19"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "16.6",
+        "5.22"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "18.58",
+        "18.65"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "6.23",
+        "18.36",
+        "6.32",
+        "3.16"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "3.9",
+        "5.22",
+        "9.27"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "18.33",
+        "6.32",
+        "16.5",
+        "18.52"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "7.18",
+        "16.6",
+        "18.61"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "3.16",
+        "3.42",
+        "18.35"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "6.25",
+        "6.3"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "3.42",
+        "4.39",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "1.39",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.52",
+        "4.10",
+        "18.55"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "3.42",
+        "5.12"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "6.23",
+        "18.61",
+        "3.9"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "4.39",
+        "3.36"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "4.17",
+        "13.27",
+        "4.20"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "10.4",
+        "15.8",
+        "4.41"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "5.12",
+        "18.35",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "1.39",
+        "2.64",
+        "13.24",
+        "17.17"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "2.15",
+        "14.3",
+        "5.18",
+        "2.44"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "2.15",
+        "13.27",
+        "4.33"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "16.5",
+        "18.51"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "18.73",
+        "4.10",
+        "17.3",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "12.19",
+        "18.57",
+        "2.41",
+        "5.7"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "18.49",
+        "3.20",
+        "2.56",
+        "18.72"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "5.23",
+        "17.11",
+        "18.32"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "14.3",
+        "4.17"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "12.4",
+        "10.11",
+        "7.15"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.73",
+        "5.7",
+        "14.19"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "10.9",
+        "18.63"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "5.12",
+        "18.50"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "18.60",
+        "6.32",
+        "12.6",
+        "18.19"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "18.35",
+        "18.53",
+        "13.24",
+        "6.10"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "18.48",
+        "15.8",
+        "13.24"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "4.17",
+        "1.31"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "4.20",
+        "12.4",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "18.52",
+        "3.9"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "18.50",
+        "13.7"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "10.4",
+        "16.18"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "16.5",
+        "10.4"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "13.29",
+        "6.9",
+        "17.11"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "16.18",
+        "5.18"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "5.25",
+        "16.10",
+        "8.3",
+        "7.27"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "7.17",
+        "4.39",
+        "17.20",
+        "2.64"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "13.24",
+        "10.9"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "15.10",
+        "13.11"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "1.39",
+        "18.51",
+        "18.48"
+      ],
+      "stories": [
+        "Krishna_Putana",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "18.19",
+        "9.34",
+        "14.19",
+        "7.18"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "18.73",
+        "4.33",
+        "12.4"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "3.42",
+        "18.35"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "5.12",
+        "16.6",
+        "18.64"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.57",
+        "18.73"
+      ],
+      "stories": [
+        "Krishna_Akrura",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "14.19",
+        "15.3",
+        "7.16"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel exposed but grounded in intention",
+      "verses": [
+        "5.8",
+        "18.72",
+        "4.33"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.26",
+        "3.36",
+        "18.61"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "18.32",
+        "12.18",
+        "5.25",
+        "13.24"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "8.3",
+        "6.10",
+        "16.6"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "18.23",
+        "16.5",
+        "18.72"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "1.31",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am practicing patience while answers unfold",
+      "verses": [
+        "2.15",
+        "8.6",
+        "18.49",
+        "10.4"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel unsure but steady in my commitment",
+      "verses": [
+        "9.34",
+        "2.40",
+        "2.64",
+        "13.27"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled yet focused on responsibility",
+      "verses": [
+        "9.27",
+        "12.6",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "2.64",
+        "4.17"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am choosing consistency over comfort",
+      "verses": [
+        "1.31",
+        "6.23",
+        "10.4",
+        "18.53"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.60",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Bhishma_Arrowbed",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "18.58",
+        "9.30",
+        "18.19",
+        "9.1"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "15.5",
+        "13.27",
+        "8.3",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "18.63",
+        "18.35",
+        "7.18"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am moving forward without needing emotional certainty",
+      "verses": [
+        "3.43",
+        "12.6"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am learning to persist without reassurance",
+      "verses": [
+        "15.8",
+        "9.30",
+        "7.16"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by ambiguity but remain deliberate",
+      "verses": [
+        "7.18",
+        "15.8",
+        "6.8",
+        "7.17"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain yet unwilling to retreat",
+      "verses": [
+        "7.27",
+        "18.52"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am acting with care despite lingering doubt",
+      "verses": [
+        "2.39",
+        "18.37",
+        "18.36"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    }
+  ]
+}

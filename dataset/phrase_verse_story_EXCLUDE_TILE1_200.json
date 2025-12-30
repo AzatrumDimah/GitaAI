@@ -1,0 +1,2308 @@
+{
+  "tile": "exclude_tile1",
+  "batch_id": 1,
+  "items": [
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "18.36",
+        "4.41"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "6.10",
+        "18.48"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "10.4",
+        "17.20",
+        "3.9"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "18.37",
+        "7.17",
+        "9.34",
+        "7.27"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.64",
+        "2.41",
+        "18.60"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "4.33",
+        "5.12",
+        "18.73"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "1.31",
+        "16.10",
+        "2.44"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "6.29",
+        "12.19",
+        "3.16"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "6.9",
+        "7.27"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "10.36",
+        "6.29",
+        "9.34",
+        "6.10"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "12.18",
+        "18.54",
+        "3.43"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.32",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "15.5",
+        "10.4",
+        "3.20",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "17.3",
+        "2.64",
+        "18.60",
+        "6.10"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "6.25",
+        "9.26",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "17.20",
+        "2.41",
+        "18.65",
+        "4.39"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "18.71",
+        "5.12"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "16.10",
+        "13.7",
+        "3.43",
+        "15.3"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "16.6",
+        "2.41",
+        "18.26",
+        "18.19"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.60",
+        "7.27",
+        "18.50",
+        "4.39"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.19",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "13.7",
+        "3.33"
+      ],
+      "stories": [
+        "Krishna_Yadava_End",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "9.1",
+        "15.3",
+        "18.37",
+        "2.41"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "10.36",
+        "3.36",
+        "10.11",
+        "16.5"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "7.27",
+        "1.39",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "2.44",
+        "18.26"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "6.29",
+        "16.5"
+      ],
+      "stories": [
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "17.20",
+        "7.15"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "18.51",
+        "18.62"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "18.73",
+        "8.6",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "14.3",
+        "18.50"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.55",
+        "4.33",
+        "18.73",
+        "5.7"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "3.16",
+        "8.3",
+        "2.40",
+        "18.73"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "7.18",
+        "17.3",
+        "6.10",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "17.3",
+        "18.37",
+        "15.8"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "3.43",
+        "5.23",
+        "5.7"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.63",
+        "9.34",
+        "6.32"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "18.33",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "8.3",
+        "6.3",
+        "3.36"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "10.36",
+        "5.18",
+        "2.65",
+        "18.53"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "6.25",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "9.30",
+        "3.7"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "2.39",
+        "17.17",
+        "6.29",
+        "17.20"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "6.10",
+        "6.9"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.63",
+        "6.3",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "3.42",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "13.29",
+        "18.17",
+        "17.11"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "8.6",
+        "13.29"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "13.11",
+        "15.3",
+        "4.10",
+        "13.27"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "4.41",
+        "7.27",
+        "8.3"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.50",
+        "6.29"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "16.6",
+        "17.20",
+        "6.8"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "13.7",
+        "12.6",
+        "4.41",
+        "12.18"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "15.5",
+        "17.20",
+        "18.50",
+        "7.18"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "4.20",
+        "18.73",
+        "6.9",
+        "2.39"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "15.3",
+        "18.64"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "16.5",
+        "17.3",
+        "18.64"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "17.3",
+        "9.34",
+        "18.37",
+        "18.65"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.35",
+        "3.36",
+        "18.55"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "6.8",
+        "5.25"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "14.19",
+        "18.35",
+        "13.29",
+        "3.33"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "8.6",
+        "12.6",
+        "4.10",
+        "16.5"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.58",
+        "4.41",
+        "10.11"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "2.41",
+        "5.12"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "18.71",
+        "4.39"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "2.64",
+        "2.15",
+        "3.20",
+        "7.16"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "12.18",
+        "18.51"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.17",
+        "18.37",
+        "4.17"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "18.61",
+        "1.39"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "14.19",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "3.36",
+        "1.39",
+        "18.48"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "3.27",
+        "2.15",
+        "4.17",
+        "6.32"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "4.10",
+        "16.18",
+        "14.3",
+        "18.57"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "6.23",
+        "7.18",
+        "16.18"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "3.36",
+        "1.31",
+        "13.27"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.73",
+        "2.40",
+        "7.27"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "2.39",
+        "6.10",
+        "18.53"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "10.4",
+        "17.14",
+        "18.63",
+        "7.17"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "12.4",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "3.16",
+        "13.29",
+        "2.65"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "6.9",
+        "3.9",
+        "4.41",
+        "18.54"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "8.3",
+        "10.4"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "17.14",
+        "18.52"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "18.62",
+        "18.23",
+        "4.10",
+        "16.18"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "2.40",
+        "18.26",
+        "18.63"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "3.42",
+        "18.60"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "18.49",
+        "15.10",
+        "15.8",
+        "6.8"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "18.33",
+        "18.63"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Arjuna_Agni_Khanda"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "18.57",
+        "12.6"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "9.1",
+        "12.18",
+        "18.63",
+        "18.65"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.64",
+        "5.25"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "18.56",
+        "6.23",
+        "2.15",
+        "13.24"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "8.3",
+        "3.7",
+        "18.52",
+        "18.17"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "7.15",
+        "9.26",
+        "13.29",
+        "15.8"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End",
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "3.27",
+        "13.29"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "3.36",
+        "5.8",
+        "12.4"
+      ],
+      "stories": [
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "18.36",
+        "18.73"
+      ],
+      "stories": [
+        "Bheema_Hidimba",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "18.58",
+        "8.3",
+        "12.4",
+        "18.72"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "7.18",
+        "9.27",
+        "10.9"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "9.26",
+        "10.4",
+        "13.7"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "9.34",
+        "18.48"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "1.39",
+        "4.17",
+        "18.23"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "16.18",
+        "8.3",
+        "6.32"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "2.40",
+        "4.33",
+        "18.17",
+        "17.14"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "1.39",
+        "9.27",
+        "5.22"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "3.16",
+        "18.73",
+        "4.33",
+        "10.36"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "18.52",
+        "18.71"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "5.23",
+        "5.18",
+        "17.3"
+      ],
+      "stories": [
+        "Parikshit_Final_Week"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "3.33",
+        "13.11",
+        "14.19",
+        "18.56"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.53",
+        "7.27"
+      ],
+      "stories": [
+        "Yudhishthira_Lie",
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "13.24",
+        "12.18",
+        "16.18"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "3.27",
+        "16.5",
+        "18.72"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "2.65",
+        "18.48"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "18.71",
+        "3.16",
+        "12.19"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "12.6",
+        "9.1",
+        "4.17"
+      ],
+      "stories": [
+        "Draupadi_Keechaka",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.56",
+        "18.51"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.59",
+        "4.10",
+        "18.32"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "10.11",
+        "17.11"
+      ],
+      "stories": [
+        "Krishna_Sudakshina",
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "7.15",
+        "18.54",
+        "17.20",
+        "7.18"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "18.62",
+        "4.20"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "1.39",
+        "6.29",
+        "5.8",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Balarama_Rohini"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "13.27",
+        "15.10",
+        "18.63"
+      ],
+      "stories": [
+        "Krishna_Syamantaka",
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "4.41",
+        "10.4",
+        "7.17",
+        "5.7"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.36",
+        "6.23",
+        "17.20",
+        "13.11"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "5.18",
+        "6.32"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Krishna_Balarama_Divergence"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "2.44",
+        "18.57"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.48",
+        "17.11",
+        "6.9"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "6.9",
+        "1.39"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "15.3",
+        "3.27"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.56",
+        "16.18",
+        "9.27",
+        "5.22"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "5.12",
+        "6.29"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "10.36",
+        "18.64",
+        "4.33"
+      ],
+      "stories": [
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "13.27",
+        "18.17",
+        "9.27"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "4.39",
+        "9.30",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Trivakra",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "10.9",
+        "18.33",
+        "6.25",
+        "18.72"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "10.4",
+        "18.17"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "13.7",
+        "18.26",
+        "13.11",
+        "5.25"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "10.4",
+        "17.14"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "17.14",
+        "8.6"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "16.6",
+        "12.6"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "4.41",
+        "5.25",
+        "5.18",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Jarasandha",
+        "Krishna_Uddhava_Message"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "7.18",
+        "13.11",
+        "18.49"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "2.64",
+        "18.32",
+        "18.19",
+        "18.33"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "12.6",
+        "8.6",
+        "18.61"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.57",
+        "2.56",
+        "7.16",
+        "18.71"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "16.18",
+        "10.4",
+        "7.15",
+        "18.51"
+      ],
+      "stories": [
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "15.3",
+        "6.29",
+        "10.4"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "18.36",
+        "16.10",
+        "5.23",
+        "15.10"
+      ],
+      "stories": [
+        "Balarama_River"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "18.59",
+        "18.36",
+        "18.62"
+      ],
+      "stories": [
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.61",
+        "5.7",
+        "10.9",
+        "18.33"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "4.41",
+        "3.20",
+        "6.25",
+        "13.7"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "2.40",
+        "10.11",
+        "7.16"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "18.36",
+        "6.3",
+        "17.3",
+        "4.17"
+      ],
+      "stories": [
+        "Arjuna_Agni_Khanda",
+        "Yudhishthira_Dog"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "18.19",
+        "5.8"
+      ],
+      "stories": [
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "13.7",
+        "3.36",
+        "12.19"
+      ],
+      "stories": [
+        "Krishna_Radha_Separation",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "12.4",
+        "14.3",
+        "5.23"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.49",
+        "2.44",
+        "2.41",
+        "3.42"
+      ],
+      "stories": [
+        "Krishna_Putana"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "15.10",
+        "18.61"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "16.6",
+        "7.27",
+        "6.9"
+      ],
+      "stories": [
+        "Yudhishthira_Dog",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "18.73",
+        "17.20"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "9.30",
+        "7.15",
+        "3.36",
+        "17.3"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "18.59",
+        "12.19",
+        "3.27"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "18.65",
+        "5.22",
+        "3.43",
+        "15.5"
+      ],
+      "stories": [
+        "Parikshit_Final_Week",
+        "Krishna_Shabari"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "16.10",
+        "2.64"
+      ],
+      "stories": [
+        "Krishna_Gandhari_Curse",
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "18.32",
+        "5.8"
+      ],
+      "stories": [
+        "Krishna_Ascension",
+        "Krishna_Radha_Separation"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "9.1",
+        "18.65",
+        "1.31"
+      ],
+      "stories": [
+        "Krishna_Shabari",
+        "Krishna_Duryodhana_Choice"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "3.33",
+        "18.72",
+        "17.14",
+        "6.3"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "9.27",
+        "18.56"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "8.3",
+        "18.17",
+        "4.10"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "9.34",
+        "3.9",
+        "16.10"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "3.9",
+        "18.52",
+        "18.32"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "1.39",
+        "18.23"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "16.10",
+        "6.25",
+        "15.8"
+      ],
+      "stories": [
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "4.10",
+        "18.72",
+        "18.51",
+        "7.17"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha",
+        "Krishna_Gandhari_Curse"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "3.42",
+        "2.56",
+        "10.36",
+        "18.49"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "18.51",
+        "18.58",
+        "6.3",
+        "15.8"
+      ],
+      "stories": [
+        "Krishna_Balarama_Divergence",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "16.5",
+        "5.23",
+        "18.49",
+        "3.16"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "2.44",
+        "8.6",
+        "18.57",
+        "10.36"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "1.39",
+        "9.27"
+      ],
+      "stories": [
+        "Yudhishthira_Lie"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "3.20",
+        "18.58"
+      ],
+      "stories": [
+        "Bhima_Duryodhana_Final",
+        "Krishna_Syamantaka"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "18.52",
+        "8.3",
+        "6.9",
+        "15.5"
+      ],
+      "stories": [
+        "Krishna_Trivakra"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "3.27",
+        "13.29"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Krishna_Shantanu_Ganga"
+      ]
+    },
+    {
+      "phrase": "I feel uncertain without the familiar patterns I relied on",
+      "verses": [
+        "12.18",
+        "18.37"
+      ],
+      "stories": [
+        "Krishna_Gopis_Departure"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "6.10",
+        "4.20"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "17.3",
+        "6.29",
+        "7.27"
+      ],
+      "stories": [
+        "Bheema_Baka",
+        "Krishna_Akrura"
+      ]
+    },
+    {
+      "phrase": "I am discovering strength beyond reassurance and approval",
+      "verses": [
+        "12.6",
+        "18.32",
+        "18.35"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "18.71",
+        "2.44",
+        "13.11"
+      ],
+      "stories": [
+        "Arjuna_Urvashi_Curse",
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "18.36",
+        "5.22",
+        "16.10"
+      ],
+      "stories": [
+        "Krishna_Sudakshina"
+      ]
+    },
+    {
+      "phrase": "I am sitting with discomfort instead of reaching for relief",
+      "verses": [
+        "12.18",
+        "16.6",
+        "18.58"
+      ],
+      "stories": [
+        "Bheema_Baka"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "6.3",
+        "2.64",
+        "8.3",
+        "18.19"
+      ],
+      "stories": [
+        "Subhadra_Abduction"
+      ]
+    },
+    {
+      "phrase": "I feel unsettled after realizing comfort often hides deeper truths",
+      "verses": [
+        "7.27",
+        "5.7"
+      ],
+      "stories": [
+        "Krishna_Kamsa_End"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "1.39",
+        "13.29"
+      ],
+      "stories": [
+        "Bheema_Hidimba"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "18.33",
+        "10.36"
+      ],
+      "stories": [
+        "Yudhishthira_Ashwamedha"
+      ]
+    },
+    {
+      "phrase": "I feel pushed to confront realities I avoided before",
+      "verses": [
+        "4.33",
+        "3.36",
+        "17.3",
+        "2.41"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Draupadi_Forest_Insult"
+      ]
+    },
+    {
+      "phrase": "I am questioning choices that once felt emotionally safe",
+      "verses": [
+        "7.18",
+        "17.3",
+        "18.62",
+        "18.36"
+      ],
+      "stories": [
+        "Krishna_Yadava_End"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "12.18",
+        "14.19"
+      ],
+      "stories": [
+        "Krishna_Jarasandha"
+      ]
+    },
+    {
+      "phrase": "I am learning to stand without emotional crutches",
+      "verses": [
+        "17.11",
+        "18.71"
+      ],
+      "stories": [
+        "Draupadi_Forest_Insult",
+        "Krishna_Bhishma_Arrowbed"
+      ]
+    },
+    {
+      "phrase": "I am learning that growth rarely feels reassuring",
+      "verses": [
+        "18.62",
+        "3.27",
+        "13.7",
+        "3.36"
+      ],
+      "stories": [
+        "Subhadra_Abduction",
+        "Draupadi_Keechaka"
+      ]
+    },
+    {
+      "phrase": "I feel exposed after losing explanations that once protected me",
+      "verses": [
+        "5.18",
+        "2.15",
+        "4.39",
+        "16.5"
+      ],
+      "stories": [
+        "Krishna_Uddhava_Message",
+        "Krishna_Ascension"
+      ]
+    },
+    {
+      "phrase": "I feel challenged by insights that do not offer quick comfort",
+      "verses": [
+        "6.8",
+        "16.18",
+        "18.23",
+        "4.33"
+      ],
+      "stories": [
+        "Draupadi_Keechaka"
+      ]
+    }
+  ]
+}

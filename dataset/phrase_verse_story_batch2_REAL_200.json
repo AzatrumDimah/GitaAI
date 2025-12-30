@@ -1,0 +1,2500 @@
+{
+  "batch_id": 2,
+  "items": [
+    {
+      "phrase": "I feel stuck between what I want and what is expected of me",
+      "verses": [
+        "13.8",
+        "17.16",
+        "11.33"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Vidura_Wisdom",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am afraid that I will regret my choices later",
+      "verses": [
+        "16.1",
+        "3.21",
+        "6.16",
+        "8.7"
+      ],
+      "stories": [
+        "Draupadi_Court",
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "2.47",
+        "9.16",
+        "8.15"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation",
+        "Krishna_Govardhan",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "12.14",
+        "14.22",
+        "9.29"
+      ],
+      "stories": [
+        "Balarama_Withdrawal",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "3.5",
+        "11.8",
+        "11.33",
+        "2.62"
+      ],
+      "stories": [
+        "Markandeya_Death"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "12.3",
+        "18.30"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "7.19",
+        "6.35",
+        "9.22"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "11.8",
+        "6.6",
+        "15.11",
+        "12.3"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "5.3",
+        "6.6",
+        "12.16",
+        "8.15",
+        "15.11"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha",
+        "Krishna_Balarama_Education"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "12.5",
+        "14.1",
+        "2.50",
+        "12.3"
+      ],
+      "stories": [
+        "Balarama_Withdrawal"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "14.1",
+        "3.35",
+        "10.20",
+        "6.1"
+      ],
+      "stories": [
+        "Arjuna_Shiva",
+        "Vidura_Wisdom",
+        "Krishna_Balarama_Education"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "12.5",
+        "3.30",
+        "11.33",
+        "16.1",
+        "18.11"
+      ],
+      "stories": [
+        "Krishna_Muchukunda",
+        "Eklavya_Sacrifice",
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "13.8",
+        "12.16",
+        "10.10",
+        "14.23",
+        "12.17"
+      ],
+      "stories": [
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "6.1",
+        "5.10",
+        "18.11",
+        "12.15",
+        "2.31"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "12.5",
+        "1.47"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Hanuman_Sanjeevani",
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "12.16",
+        "17.16",
+        "4.7",
+        "14.1",
+        "16.1"
+      ],
+      "stories": [
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "11.45",
+        "16.3",
+        "11.8"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "11.12",
+        "12.14",
+        "6.26",
+        "13.9"
+      ],
+      "stories": [
+        "Hanuman_Sanjeevani",
+        "Arjuna_Krishna_Vishvarupa",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "2.50",
+        "10.10",
+        "8.15"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "3.35",
+        "1.47",
+        "13.8",
+        "14.22"
+      ],
+      "stories": [
+        "Vidura_Wisdom",
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "5.3",
+        "9.16",
+        "12.13",
+        "13.9"
+      ],
+      "stories": [
+        "Arjuna_Shiva"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "2.33",
+        "3.5"
+      ],
+      "stories": [
+        "Eklavya_Sacrifice",
+        "Hanuman_Sanjeevani",
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "16.3",
+        "17.16",
+        "10.20",
+        "6.6"
+      ],
+      "stories": [
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "16.2",
+        "6.35",
+        "2.48"
+      ],
+      "stories": [
+        "Balarama_Withdrawal"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "12.16",
+        "12.13",
+        "13.22"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "6.5",
+        "11.8",
+        "6.35"
+      ],
+      "stories": [
+        "Arjuna_Shiva",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "2.50",
+        "10.10"
+      ],
+      "stories": [
+        "Gandhari_Blindfold",
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "2.7",
+        "4.38",
+        "2.33"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am afraid that I will regret my choices later",
+      "verses": [
+        "6.1",
+        "17.16"
+      ],
+      "stories": [
+        "Hanuman_Sanjeevani",
+        "Abhimanyu_Chakravyuha",
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "17.5",
+        "3.8",
+        "6.35"
+      ],
+      "stories": [
+        "Krishna_Sudama",
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "18.66",
+        "3.30"
+      ],
+      "stories": [
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "13.9",
+        "2.62",
+        "7.19"
+      ],
+      "stories": [
+        "Krishna_Kaliya",
+        "Krishna_Sudama",
+        "Krishna_Rukmini_Letter"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "3.8",
+        "7.14"
+      ],
+      "stories": [
+        "Draupadi_Court",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "12.3",
+        "12.5",
+        "18.66",
+        "1.28",
+        "17.5"
+      ],
+      "stories": [
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "10.20",
+        "3.8",
+        "3.30"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Balarama_Withdrawal",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "11.8",
+        "4.18"
+      ],
+      "stories": [
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "3.35",
+        "16.3",
+        "14.23",
+        "17.5",
+        "15.15"
+      ],
+      "stories": [
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "11.12",
+        "2.38",
+        "7.14",
+        "2.47"
+      ],
+      "stories": [
+        "Karna_Charity",
+        "Krishna_Kurukshetra_Peace",
+        "Balarama_Withdrawal"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "8.7",
+        "8.15",
+        "7.19"
+      ],
+      "stories": [
+        "Karna_Charity",
+        "Arjuna_Krishna_Vishvarupa",
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "12.15",
+        "2.7"
+      ],
+      "stories": [
+        "Gandhari_Blindfold",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "18.66",
+        "10.10"
+      ],
+      "stories": [
+        "Arjuna_Shiva"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "3.21",
+        "16.24"
+      ],
+      "stories": [
+        "Krishna_Sudama",
+        "Markandeya_Death"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "1.28",
+        "2.47",
+        "15.11",
+        "6.17",
+        "11.32"
+      ],
+      "stories": [
+        "Hanuman_Sanjeevani",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "16.21",
+        "6.35",
+        "2.62",
+        "12.14",
+        "9.16"
+      ],
+      "stories": [
+        "Markandeya_Death",
+        "Krishna_Govardhan",
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "2.62",
+        "3.8",
+        "12.16",
+        "12.14",
+        "12.17"
+      ],
+      "stories": [
+        "Bhishma_Vow",
+        "Duryodhana_Fall",
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "10.10",
+        "15.15",
+        "7.19",
+        "6.26"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "12.13",
+        "11.8"
+      ],
+      "stories": [
+        "Vidura_Wisdom",
+        "Abhimanyu_Chakravyuha",
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "2.13",
+        "17.5",
+        "6.26",
+        "4.38",
+        "11.33"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "2.47",
+        "6.1",
+        "12.15"
+      ],
+      "stories": [
+        "Krishna_Kurukshetra_Peace",
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "7.3",
+        "14.23",
+        "9.29",
+        "2.14",
+        "4.18"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "6.16",
+        "2.33",
+        "2.14"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "11.45",
+        "2.50",
+        "11.32",
+        "7.19",
+        "9.29"
+      ],
+      "stories": [
+        "Parikshit_Curse",
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel stuck between what I want and what is expected of me",
+      "verses": [
+        "7.19",
+        "11.45",
+        "13.8"
+      ],
+      "stories": [
+        "Krishna_Muchukunda",
+        "Krishna_Balarama_Education",
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "2.48",
+        "2.62"
+      ],
+      "stories": [
+        "Bhishma_Vow",
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "2.33",
+        "5.10",
+        "12.3",
+        "14.24",
+        "1.28"
+      ],
+      "stories": [
+        "Arjuna_Shiva"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "2.7",
+        "15.11",
+        "6.35",
+        "14.1"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence",
+        "Vidura_Wisdom",
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "16.1",
+        "15.7",
+        "11.45",
+        "10.10"
+      ],
+      "stories": [
+        "Rama_Ravana",
+        "Kunti_Karna_Revelation",
+        "Arjuna_Shiva"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "16.21",
+        "4.16",
+        "2.48",
+        "2.47",
+        "3.35"
+      ],
+      "stories": [
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I feel stuck between what I want and what is expected of me",
+      "verses": [
+        "3.8",
+        "17.16"
+      ],
+      "stories": [
+        "Gandhari_Blindfold",
+        "Krishna_Gita_Undelivered",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "2.31",
+        "2.50",
+        "18.66"
+      ],
+      "stories": [
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "7.19",
+        "11.33",
+        "2.48"
+      ],
+      "stories": [
+        "Arjuna_Shiva",
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "16.1",
+        "6.16",
+        "18.11"
+      ],
+      "stories": [
+        "Vidura_Wisdom"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "17.16",
+        "12.3",
+        "2.62",
+        "12.13"
+      ],
+      "stories": [
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "5.10",
+        "4.38",
+        "15.11",
+        "2.48"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "4.16",
+        "3.8",
+        "6.6"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "17.16",
+        "16.2",
+        "13.9",
+        "9.16",
+        "3.21"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "14.24",
+        "7.19"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Krishna_Govardhan",
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "8.7",
+        "18.30",
+        "10.20"
+      ],
+      "stories": [
+        "Vidura_Wisdom"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "6.6",
+        "2.50",
+        "2.38",
+        "15.15"
+      ],
+      "stories": [
+        "Markandeya_Death",
+        "Sanjaya_Vision",
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "3.35",
+        "14.1",
+        "11.32"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Gandhari_Blindfold",
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "11.8",
+        "1.47",
+        "6.5",
+        "16.2",
+        "15.11"
+      ],
+      "stories": [
+        "Krishna_Kaliya",
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "16.3",
+        "18.66",
+        "11.45",
+        "15.11"
+      ],
+      "stories": [
+        "Balarama_Withdrawal",
+        "Vidura_Wisdom"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "12.13",
+        "16.2",
+        "6.1"
+      ],
+      "stories": [
+        "Arjuna_Shiva",
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "2.47",
+        "1.47",
+        "12.14"
+      ],
+      "stories": [
+        "Krishna_Sudama"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "9.16",
+        "15.15",
+        "11.33",
+        "12.15",
+        "2.48"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "12.16",
+        "16.24",
+        "17.5",
+        "7.19",
+        "11.8"
+      ],
+      "stories": [
+        "Parikshit_Curse",
+        "Hanuman_Sanjeevani"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "11.32",
+        "3.21",
+        "2.50",
+        "12.15"
+      ],
+      "stories": [
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "3.30",
+        "6.17",
+        "2.62",
+        "7.3",
+        "11.8"
+      ],
+      "stories": [
+        "Rama_Ravana",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "11.12",
+        "14.24",
+        "5.10",
+        "16.2",
+        "2.14"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "14.23",
+        "11.12",
+        "9.22",
+        "14.24"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "11.32",
+        "7.14",
+        "12.5",
+        "5.3",
+        "14.23"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha",
+        "Sanjaya_Vision",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "6.1",
+        "18.30",
+        "12.15"
+      ],
+      "stories": [
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "17.16",
+        "16.2"
+      ],
+      "stories": [
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "14.23",
+        "14.1",
+        "11.32",
+        "5.10",
+        "10.20"
+      ],
+      "stories": [
+        "Krishna_Kaliya",
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "12.13",
+        "6.17",
+        "3.5"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Krishna_Sudama",
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "3.8",
+        "7.3",
+        "14.24",
+        "16.2",
+        "2.33"
+      ],
+      "stories": [
+        "Krishna_Kurukshetra_Peace",
+        "Krishna_Kaliya",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "3.35",
+        "2.48"
+      ],
+      "stories": [
+        "Rama_Ravana",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "15.11",
+        "2.14",
+        "12.13",
+        "6.5",
+        "11.32"
+      ],
+      "stories": [
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "2.14",
+        "5.10",
+        "11.45"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha",
+        "Krishna_Govardhan",
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "2.47",
+        "13.9",
+        "3.5"
+      ],
+      "stories": [
+        "Balarama_Withdrawal",
+        "Bhishma_Vow",
+        "Krishna_Rukmini_Letter"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "3.35",
+        "14.1",
+        "7.19",
+        "16.2"
+      ],
+      "stories": [
+        "Bhishma_Vow",
+        "Balarama_Withdrawal"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "12.13",
+        "11.12",
+        "13.9",
+        "3.30"
+      ],
+      "stories": [
+        "Markandeya_Death",
+        "Gandhari_Blindfold",
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "11.45",
+        "2.14",
+        "12.5",
+        "15.15",
+        "11.32"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "2.7",
+        "2.47",
+        "12.13"
+      ],
+      "stories": [
+        "Karna_Charity",
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am afraid that I will regret my choices later",
+      "verses": [
+        "2.13",
+        "9.16",
+        "4.18",
+        "11.8"
+      ],
+      "stories": [
+        "Bhishma_Vow",
+        "Arjuna_Shiva"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "5.3",
+        "3.30"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Krishna_Rukmini_Letter",
+        "Hanuman_Sanjeevani"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "12.3",
+        "12.16"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha",
+        "Balarama_Withdrawal"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "2.14",
+        "12.5",
+        "2.38",
+        "6.26"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "11.12",
+        "10.20",
+        "14.23"
+      ],
+      "stories": [
+        "Sanjaya_Vision"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "6.6",
+        "5.3",
+        "18.11",
+        "7.14",
+        "2.13"
+      ],
+      "stories": [
+        "Ashwatthama_Night",
+        "Krishna_Muchukunda"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "6.35",
+        "2.31",
+        "9.16",
+        "4.18",
+        "13.8"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "5.3",
+        "2.33",
+        "2.14",
+        "11.12",
+        "5.10"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "4.7",
+        "13.9",
+        "2.7",
+        "6.5"
+      ],
+      "stories": [
+        "Vidura_Wisdom"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "3.8",
+        "7.3"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "3.5",
+        "2.13"
+      ],
+      "stories": [
+        "Krishna_Govardhan",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "16.24",
+        "2.33"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Hanuman_Sanjeevani"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "6.35",
+        "7.3"
+      ],
+      "stories": [
+        "Eklavya_Sacrifice",
+        "Karna_Charity",
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "17.5",
+        "12.17",
+        "10.20",
+        "16.2",
+        "2.62"
+      ],
+      "stories": [
+        "Vidura_Wisdom",
+        "Hanuman_Sanjeevani",
+        "Krishna_Sudama"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "6.17",
+        "11.8",
+        "10.10",
+        "12.3",
+        "3.5"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "17.5",
+        "16.24",
+        "2.47",
+        "2.48"
+      ],
+      "stories": [
+        "Hanuman_Sanjeevani",
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "12.5",
+        "7.14",
+        "1.47",
+        "2.47",
+        "14.24"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Hanuman_Sanjeevani"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "6.5",
+        "6.16"
+      ],
+      "stories": [
+        "Krishna_Gita_Undelivered",
+        "Balarama_Withdrawal",
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "3.21",
+        "16.3",
+        "18.30"
+      ],
+      "stories": [
+        "Ashwatthama_Night",
+        "Vidura_Wisdom",
+        "Krishna_Sudama"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "13.8",
+        "11.12",
+        "6.6",
+        "14.22",
+        "12.14"
+      ],
+      "stories": [
+        "Krishna_Rukmini_Letter",
+        "Kunti_Karna_Revelation",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "2.13",
+        "16.3",
+        "6.5"
+      ],
+      "stories": [
+        "Krishna_Gita_Undelivered",
+        "Markandeya_Death",
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "14.24",
+        "16.24"
+      ],
+      "stories": [
+        "Yudhishthira_Yaksha",
+        "Arjuna_Krishna_Vishvarupa",
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "7.14",
+        "7.3",
+        "2.62",
+        "3.35",
+        "2.14"
+      ],
+      "stories": [
+        "Yudhishthira_Yaksha",
+        "Gandhari_Blindfold",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "11.45",
+        "5.3",
+        "3.8",
+        "2.50",
+        "2.48"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "13.22",
+        "2.7",
+        "2.47"
+      ],
+      "stories": [
+        "Rama_Ravana",
+        "Vidura_Wisdom",
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "12.17",
+        "1.28",
+        "6.1",
+        "2.7"
+      ],
+      "stories": [
+        "Krishna_Govardhan",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "17.5",
+        "13.9",
+        "3.35",
+        "2.7",
+        "4.7"
+      ],
+      "stories": [
+        "Krishna_Sudama",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "6.5",
+        "14.23",
+        "8.7"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "6.5",
+        "14.1"
+      ],
+      "stories": [
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "3.8",
+        "2.47",
+        "18.11"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "7.14",
+        "9.29",
+        "3.8",
+        "12.14"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "12.17",
+        "7.3"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "17.16",
+        "5.10",
+        "16.1"
+      ],
+      "stories": [
+        "Krishna_Gita_Undelivered",
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "11.8",
+        "18.30"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "9.22",
+        "6.16",
+        "17.5",
+        "10.20",
+        "2.50"
+      ],
+      "stories": [
+        "Ashwatthama_Night",
+        "Krishna_Gita_Undelivered"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "18.11",
+        "7.19"
+      ],
+      "stories": [
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "12.5",
+        "3.30",
+        "16.21",
+        "15.7",
+        "2.50"
+      ],
+      "stories": [
+        "Krishna_Kaliya",
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "16.3",
+        "17.16",
+        "3.35",
+        "5.3"
+      ],
+      "stories": [
+        "Draupadi_Court",
+        "Yudhishthira_Yaksha",
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "4.16",
+        "11.8",
+        "1.47"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Gandhari_Blindfold",
+        "Krishna_Rukmini_Letter"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "12.14",
+        "9.16",
+        "11.45",
+        "14.24"
+      ],
+      "stories": [
+        "Arjuna_Shiva",
+        "Krishna_Kurukshetra_Peace",
+        "Markandeya_Death"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "16.21",
+        "2.47",
+        "11.33"
+      ],
+      "stories": [
+        "Hanuman_Sanjeevani",
+        "Bhishma_Vow",
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "16.21",
+        "5.3",
+        "2.38",
+        "12.14",
+        "3.35"
+      ],
+      "stories": [
+        "Krishna_Govardhan",
+        "Krishna_Balarama_Education"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "14.23",
+        "2.33",
+        "15.11",
+        "2.31",
+        "4.38"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Krishna_Sudama"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "10.20",
+        "15.15",
+        "1.28",
+        "14.23"
+      ],
+      "stories": [
+        "Krishna_Govardhan",
+        "Karna_Charity",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "1.28",
+        "5.3",
+        "2.13",
+        "16.2",
+        "16.3"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation",
+        "Parikshit_Curse"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "3.8",
+        "14.22",
+        "2.62"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "3.30",
+        "6.5",
+        "2.48"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha",
+        "Krishna_Kurukshetra_Peace"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "6.16",
+        "18.66",
+        "12.16",
+        "7.19"
+      ],
+      "stories": [
+        "Markandeya_Death",
+        "Balarama_Withdrawal",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "12.3",
+        "12.15",
+        "18.11",
+        "6.1",
+        "13.22"
+      ],
+      "stories": [
+        "Rama_Ravana",
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "14.23",
+        "13.9"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "16.3",
+        "17.16",
+        "12.5",
+        "2.33",
+        "10.10"
+      ],
+      "stories": [
+        "Draupadi_Court",
+        "Vidura_Wisdom",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "17.5",
+        "2.31",
+        "2.33"
+      ],
+      "stories": [
+        "Gandhari_Blindfold",
+        "Parikshit_Curse",
+        "Hanuman_Sanjeevani"
+      ]
+    },
+    {
+      "phrase": "I feel pressure to succeed even when I am exhausted",
+      "verses": [
+        "2.38",
+        "11.45"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "12.14",
+        "5.10",
+        "15.15",
+        "5.3",
+        "15.11"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence",
+        "Krishna_Kaliya",
+        "Arjuna_Krishna_Vishvarupa"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "14.24",
+        "4.18",
+        "12.5"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "11.45",
+        "4.18",
+        "15.11"
+      ],
+      "stories": [
+        "Krishna_Sudama"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "13.9",
+        "6.26",
+        "14.23"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence",
+        "Rama_Ravana",
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "13.9",
+        "2.33"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation",
+        "Arjuna_Krishna_Vishvarupa"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "17.16",
+        "2.50"
+      ],
+      "stories": [
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "8.15",
+        "9.29",
+        "2.31",
+        "10.20",
+        "11.8"
+      ],
+      "stories": [
+        "Ashwatthama_Night",
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I feel stuck between what I want and what is expected of me",
+      "verses": [
+        "2.31",
+        "12.3",
+        "3.35",
+        "11.33",
+        "15.7"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel pressured to meet timelines that feel unrealistic",
+      "verses": [
+        "11.45",
+        "8.15",
+        "8.7",
+        "18.66",
+        "4.38"
+      ],
+      "stories": [
+        "Duryodhana_Fall",
+        "Krishna_Kaliya",
+        "Ashwatthama_Night"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "1.47",
+        "15.7"
+      ],
+      "stories": [
+        "Draupadi_Court",
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "4.38",
+        "11.33",
+        "8.7",
+        "2.13"
+      ],
+      "stories": [
+        "Markandeya_Death",
+        "Balarama_Withdrawal"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "6.17",
+        "6.26",
+        "7.14",
+        "18.66"
+      ],
+      "stories": [
+        "Karna_Charity",
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "3.30",
+        "15.11",
+        "16.24"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "18.11",
+        "1.28",
+        "12.5",
+        "14.1",
+        "12.13"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel stuck between what I want and what is expected of me",
+      "verses": [
+        "15.11",
+        "9.29"
+      ],
+      "stories": [
+        "Ashwatthama_Night",
+        "Hanuman_Sanjeevani",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am afraid that I will regret my choices later",
+      "verses": [
+        "11.12",
+        "7.14",
+        "15.11",
+        "8.7",
+        "5.10"
+      ],
+      "stories": [
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "6.26",
+        "10.10",
+        "6.35",
+        "4.7"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "12.15",
+        "4.38",
+        "12.13",
+        "6.1",
+        "13.8"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha",
+        "Krishna_Kurukshetra_Peace",
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "8.7",
+        "2.62",
+        "16.1",
+        "12.13"
+      ],
+      "stories": [
+        "Ashwatthama_Night",
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "4.18",
+        "6.16"
+      ],
+      "stories": [
+        "Krishna_Rukmini_Letter",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "2.38",
+        "7.3",
+        "10.20",
+        "1.47",
+        "2.14"
+      ],
+      "stories": [
+        "Duryodhana_Fall",
+        "Kunti_Karna_Revelation",
+        "Arjuna_Shiva"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "2.14",
+        "14.1",
+        "4.18"
+      ],
+      "stories": [
+        "Hanuman_Sanjeevani",
+        "Karna_Charity",
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "12.3",
+        "15.15",
+        "6.5",
+        "11.32",
+        "3.30"
+      ],
+      "stories": [
+        "Krishna_Govardhan"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "8.7",
+        "16.24"
+      ],
+      "stories": [
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "3.35",
+        "3.8",
+        "2.31",
+        "9.22",
+        "13.22"
+      ],
+      "stories": [
+        "Karna_Charity",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "11.12",
+        "17.5",
+        "2.13"
+      ],
+      "stories": [
+        "Krishna_Balarama_Education",
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "16.24",
+        "9.29",
+        "13.22",
+        "16.3"
+      ],
+      "stories": [
+        "Vidura_Wisdom"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "5.10",
+        "15.7"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I am afraid my mistakes define who I am",
+      "verses": [
+        "17.5",
+        "7.19"
+      ],
+      "stories": [
+        "Karna_Charity",
+        "Krishna_Rukmini_Letter",
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I am tired of carrying guilt for things I cannot change",
+      "verses": [
+        "6.35",
+        "6.16"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "12.17",
+        "18.11",
+        "2.50"
+      ],
+      "stories": [
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel emotionally fragile and close to breaking down",
+      "verses": [
+        "2.38",
+        "9.22",
+        "10.20"
+      ],
+      "stories": [
+        "Rama_Ravana",
+        "Ashwatthama_Night",
+        "Arjuna_Krishna_Vishvarupa"
+      ]
+    },
+    {
+      "phrase": "I am constantly worried that I am making the wrong life choices",
+      "verses": [
+        "11.33",
+        "2.50"
+      ],
+      "stories": [
+        "Balarama_Withdrawal",
+        "Krishna_Gita_Undelivered",
+        "Krishna_Rukmini_Letter"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "16.2",
+        "14.23",
+        "6.5"
+      ],
+      "stories": [
+        "Bhishma_Vow",
+        "Parikshit_Curse",
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I feel disconnected from my own ambitions and dreams",
+      "verses": [
+        "14.23",
+        "3.8",
+        "7.19",
+        "18.11"
+      ],
+      "stories": [
+        "Bhishma_Vow",
+        "Duryodhana_Fall"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "6.1",
+        "2.14",
+        "12.13"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence",
+        "Bhishma_Vow"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "6.17",
+        "11.33",
+        "4.16",
+        "3.8"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Sahadeva_Wisdom_Silence",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "2.50",
+        "1.47",
+        "6.5",
+        "5.10"
+      ],
+      "stories": [
+        "Draupadi_Court"
+      ]
+    },
+    {
+      "phrase": "I feel disappointed in myself more often than I admit",
+      "verses": [
+        "4.38",
+        "10.10"
+      ],
+      "stories": [
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "17.16",
+        "1.47"
+      ],
+      "stories": [
+        "Parikshit_Curse",
+        "Duryodhana_Fall",
+        "Gandhari_Blindfold"
+      ]
+    },
+    {
+      "phrase": "I am scared that my best years are already behind me",
+      "verses": [
+        "17.16",
+        "12.15",
+        "18.66"
+      ],
+      "stories": [
+        "Rama_Ravana"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "13.22",
+        "15.11"
+      ],
+      "stories": [
+        "Kunti_Karna_Revelation",
+        "Eklavya_Sacrifice"
+      ]
+    },
+    {
+      "phrase": "I feel restless even during moments meant for rest",
+      "verses": [
+        "2.47",
+        "2.13"
+      ],
+      "stories": [
+        "Arjuna_Krishna_Vishvarupa",
+        "Yudhishthira_Yaksha"
+      ]
+    },
+    {
+      "phrase": "I am tired of constantly proving my worth",
+      "verses": [
+        "16.3",
+        "17.5",
+        "2.33"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "13.22",
+        "2.33"
+      ],
+      "stories": [
+        "Draupadi_Court",
+        "Krishna_Balarama_Education"
+      ]
+    },
+    {
+      "phrase": "I am struggling to trust my own inner voice",
+      "verses": [
+        "10.10",
+        "13.9"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence",
+        "Kunti_Karna_Revelation",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am anxious about how others perceive my failures",
+      "verses": [
+        "5.3",
+        "17.16",
+        "2.33",
+        "12.13"
+      ],
+      "stories": [
+        "Krishna_Kurukshetra_Peace",
+        "Krishna_Gita_Undelivered",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel mentally cluttered and unable to focus clearly",
+      "verses": [
+        "12.13",
+        "6.16",
+        "1.47",
+        "8.7"
+      ],
+      "stories": [
+        "Sanjaya_Vision",
+        "Krishna_Balarama_Education",
+        "Krishna_Kaliya"
+      ]
+    },
+    {
+      "phrase": "I am overwhelmed by the pace at which life is moving",
+      "verses": [
+        "8.7",
+        "4.18",
+        "12.13"
+      ],
+      "stories": [
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel invisible despite trying my hardest every day",
+      "verses": [
+        "14.23",
+        "6.5",
+        "6.6",
+        "12.15",
+        "14.24"
+      ],
+      "stories": [
+        "Krishna_Govardhan",
+        "Vidura_Wisdom"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "12.15",
+        "2.48"
+      ],
+      "stories": [
+        "Krishna_Sudama",
+        "Krishna_Rukmini_Letter",
+        "Abhimanyu_Chakravyuha"
+      ]
+    },
+    {
+      "phrase": "I feel burdened by responsibilities I never asked for",
+      "verses": [
+        "12.5",
+        "11.32"
+      ],
+      "stories": [
+        "Karna_Charity"
+      ]
+    },
+    {
+      "phrase": "I am afraid that slowing down will make me fall behind",
+      "verses": [
+        "3.35",
+        "1.28",
+        "16.3",
+        "2.31",
+        "2.14"
+      ],
+      "stories": [
+        "Sahadeva_Wisdom_Silence",
+        "Gandhari_Blindfold",
+        "Rama_Ravana"
+      ]
+    }
+  ]
+}

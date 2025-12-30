@@ -1,0 +1,3195 @@
+{
+  "verses": [
+    {
+      "id": "1.28",
+      "chapter": 1,
+      "verse": 28,
+      "sanskrit": "दृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ।",
+      "transliteration": "Dṛṣṭvemam sva-janaṁ kṛṣṇa yuyutsum samupasthitam",
+      "translation": "Seeing my own people ready to fight, my resolve falters.",
+      "context": "Arjuna confronts emotional collapse before the war.",
+      "relevant_for": [
+        "moral injury",
+        "family conflict",
+        "ethical paralysis"
+      ],
+      "feeling": [
+        "grief",
+        "confusion"
+      ],
+      "explanation": "Arjuna’s breakdown is not weakness; it is the human cost of ethical conflict. When duty clashes with attachment, the body reacts before the mind can reason.",
+      "mythology_key": "Krishna_Gita_Undelivered"
+    },
+    {
+      "id": "1.31",
+      "chapter": 1,
+      "verse": 31,
+      "sanskrit": "न च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ।",
+      "transliteration": "Na ca śreyo ’nupaśyāmi hatvā sva-janam āhave",
+      "translation": "I see no good in destroying my own people.",
+      "context": "Arjuna questions the moral cost of victory.",
+      "relevant_for": [
+        "moral injury",
+        "ethical conflict"
+      ],
+      "feeling": [
+        "distress"
+      ],
+      "explanation": "Arjuna recognizes that success can still feel like failure when it violates core values. This verse speaks to situations where winning does not bring peace.",
+      "mythology_key": "Yudhishthira_Lie"
+    },
+    {
+      "id": "1.39",
+      "chapter": 1,
+      "verse": 39,
+      "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।",
+      "transliteration": "Kula-kṣaye praṇaśyanti kula-dharmāḥ sanātanāḥ",
+      "translation": "When families collapse, inherited values erode.",
+      "context": "Arjuna fears long-term moral damage from violence.",
+      "relevant_for": [
+        "fear of social breakdown",
+        "intergenerational harm"
+      ],
+      "feeling": [
+        "anxiety"
+      ],
+      "explanation": "Arjuna’s concern extends beyond himself. He recognizes that harm ripples outward, affecting structures larger than individuals.",
+      "mythology_key": "Yudhishthira_Dog"
+    },
+    {
+      "id": "1.47",
+      "chapter": 1,
+      "verse": 47,
+      "sanskrit": "एवमुक्त्वार्जुनः सङ्ख्ये रथोपस्थ उपाविशत् ।",
+      "transliteration": "Evam uktvā arjunaḥ saṅkhye rathopastha upāviśat",
+      "translation": "Having spoken thus, Arjuna sat down, overwhelmed.",
+      "context": "Arjuna temporarily withdraws from action.",
+      "relevant_for": [
+        "shutdown response",
+        "overwhelm"
+      ],
+      "feeling": [
+        "despair"
+      ],
+      "explanation": "Sometimes collapse precedes clarity. This pause creates space for deeper understanding rather than impulsive action.",
+      "mythology_key": "Sanjaya_Vision"
+    },
+    {
+      "id": "2.7",
+      "chapter": 2,
+      "verse": 7,
+      "sanskrit": "कार्पण्यदोषोपहतस्वभावः पृच्छामि त्वां धर्मसम्मूढचेताः ।",
+      "transliteration": "Kārpaṇya-doṣopahata-svabhāvaḥ pṛcchāmi tvāṁ dharma-sammūḍha-cetāḥ",
+      "translation": "My judgment is clouded; I ask you what is right.",
+      "context": "Arjuna openly admits confusion and seeks guidance.",
+      "relevant_for": [
+        "decision paralysis",
+        "moral confusion",
+        "seeking direction"
+      ],
+      "feeling": [
+        "confusion",
+        "vulnerability"
+      ],
+      "explanation": "This verse establishes that clarity begins with honesty. The Gita does not shame doubt; it treats it as a valid human state. Arjuna’s strength here is not certainty, but the willingness to admit he does not know. In modern life, confusion often appears when values clash. This verse reassures that asking for help is not weakness but readiness for growth.",
+      "mythology_key": "Yudhishthira_Yaksha"
+    },
+    {
+      "id": "2.13",
+      "chapter": 2,
+      "verse": 13,
+      "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।",
+      "transliteration": "Dehino ’smin yathā dehe kaumāraṁ yauvanaṁ jarā",
+      "translation": "Just as the body passes through stages, life moves onward.",
+      "context": "Krishna reframes loss and change as natural transitions.",
+      "relevant_for": [
+        "grief",
+        "aging",
+        "fear of death"
+      ],
+      "feeling": [
+        "sadness",
+        "fear"
+      ],
+      "explanation": "Krishna does not deny grief but places it within a wider frame. Change is constant, even when painful. This verse helps loosen the belief that loss is annihilation. Understanding impermanence does not erase pain, but it softens resistance to it.",
+      "mythology_key": "Markandeya_Death"
+    },
+    {
+      "id": "2.14",
+      "chapter": 2,
+      "verse": 14,
+      "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।",
+      "transliteration": "Mātrā-sparśās tu kaunteya śītoṣṇa-sukha-duḥkha-dāḥ",
+      "translation": "Pleasure and pain arise from contact and pass away.",
+      "context": "Krishna explains emotional impermanence.",
+      "relevant_for": [
+        "emotional overwhelm",
+        "stress",
+        "change"
+      ],
+      "feeling": [
+        "anxiety",
+        "distress"
+      ],
+      "explanation": "This verse encourages endurance without denial. Experiences feel intense, but they do not define us permanently. Strength lies in recognizing their temporary nature rather than reacting impulsively.",
+      "mythology_key": "Markandeya_Death"
+    },
+    {
+      "id": "2.15",
+      "chapter": 2,
+      "verse": 15,
+      "sanskrit": "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ ।",
+      "transliteration": "Yaṁ hi na vyathayanty ete puruṣaṁ puruṣarṣabha",
+      "translation": "One unmoved by pleasure and pain is steady.",
+      "context": "Krishna defines resilience.",
+      "relevant_for": [
+        "emotional regulation",
+        "stress tolerance"
+      ],
+      "feeling": [
+        "steadiness"
+      ],
+      "explanation": "Resilience is not numbness but balance. Stability grows from reduced reactivity.",
+      "mythology_key": "Krishna_Yadava_End"
+    },
+    {
+      "id": "2.31",
+      "chapter": 2,
+      "verse": 31,
+      "sanskrit": "स्वधर्ममपि चावेक्ष्य",
+      "transliteration": "Sva-dharmam api cāvekṣya",
+      "translation": "Considering your responsibility, hesitation fades.",
+      "context": "Krishna urges Arjuna to act aligned with duty.",
+      "relevant_for": [
+        "role conflict",
+        "avoidance"
+      ],
+      "feeling": [
+        "hesitation"
+      ],
+      "explanation": "Responsibility clarifies action when emotion clouds judgment.",
+      "mythology_key": "Duryodhana_Fall"
+    },
+    {
+      "id": "2.33",
+      "chapter": 2,
+      "verse": 33,
+      "sanskrit": "अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि ।",
+      "transliteration": "Atha cet tvam imaṁ dharmyaṁ saṅgrāmaṁ na kariṣyasi",
+      "translation": "If you avoid this responsibility, you abandon your duty.",
+      "context": "Krishna reframes avoidance as choice.",
+      "relevant_for": [
+        "avoidance",
+        "fear-based decisions"
+      ],
+      "feeling": [
+        "fear"
+      ],
+      "explanation": "Avoidance does not remove responsibility; it only postpones its cost.",
+      "mythology_key": "Balarama_Withdrawal"
+    },
+    {
+      "id": "2.38",
+      "chapter": 2,
+      "verse": 38,
+      "sanskrit": "सुखदुःखे समे कृत्वा",
+      "transliteration": "Sukha-duḥkhe same kṛtvā",
+      "translation": "Treat pleasure and pain alike.",
+      "context": "Krishna teaches emotional balance.",
+      "relevant_for": [
+        "emotional swings"
+      ],
+      "feeling": [
+        "steadiness"
+      ],
+      "explanation": "Balance reduces reactivity.",
+      "mythology_key": "Sanjaya_Vision"
+    },
+    {
+      "id": "2.39",
+      "chapter": 2,
+      "verse": 39,
+      "sanskrit": "एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु ।",
+      "transliteration": "Eṣā te ’bhihitā sāṅkhye buddhir yoge tv imāṁ śṛṇu",
+      "translation": "This understanding prepares you to act without bondage.",
+      "context": "Krishna transitions from theory to applied action.",
+      "relevant_for": [
+        "overthinking",
+        "analysis paralysis"
+      ],
+      "feeling": [
+        "readiness"
+      ],
+      "explanation": "Insight matters only when it enables movement. Knowledge that does not lead to action remains incomplete.",
+      "mythology_key": "Krishna_Duryodhana_Choice"
+    },
+    {
+      "id": "2.40",
+      "chapter": 2,
+      "verse": 40,
+      "sanskrit": "नेहाभिक्रमनाशोऽस्ति",
+      "transliteration": "Nehābhikrama-nāśo ’sti",
+      "translation": "No sincere effort is ever lost.",
+      "context": "Krishna reassures Arjuna about partial progress.",
+      "relevant_for": [
+        "fear of failure",
+        "starting over"
+      ],
+      "feeling": [
+        "hope"
+      ],
+      "explanation": "Growth compounds quietly. Even incomplete effort leaves residue of learning.",
+      "mythology_key": "Arjuna_Urvashi_Curse"
+    },
+    {
+      "id": "2.41",
+      "chapter": 2,
+      "verse": 41,
+      "sanskrit": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन ।",
+      "transliteration": "Vyavasāyātmikā buddhir ekeha kuru-nandana",
+      "translation": "Focused understanding moves in one direction.",
+      "context": "Krishna contrasts clarity with scattered effort.",
+      "relevant_for": [
+        "distraction",
+        "lack of direction"
+      ],
+      "feeling": [
+        "determination"
+      ],
+      "explanation": "Energy multiplies when direction is unified.",
+      "mythology_key": "Krishna_Akrura"
+    },
+    {
+      "id": "2.44",
+      "chapter": 2,
+      "verse": 44,
+      "sanskrit": "भोगैश्वर्यप्रसक्तानां",
+      "transliteration": "Bhogaiśvarya-prasaktānāṁ",
+      "translation": "Attachment to pleasure clouds judgment.",
+      "context": "Krishna warns against excess attachment.",
+      "relevant_for": [
+        "material obsession",
+        "status anxiety"
+      ],
+      "feeling": [
+        "restlessness"
+      ],
+      "explanation": "Pleasure becomes a distraction when it replaces purpose.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "2.47",
+      "chapter": 2,
+      "verse": 47,
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।",
+      "transliteration": "Karmanye vadhikaraste mā phaleṣu kadācana",
+      "translation": "You have a right to action alone, never to its results.",
+      "context": "Krishna removes Arjuna’s fixation on outcomes.",
+      "relevant_for": [
+        "fear of failure",
+        "performance anxiety",
+        "career pressure"
+      ],
+      "feeling": [
+        "anxiety",
+        "self-doubt"
+      ],
+      "explanation": "The burden of results often paralyzes effort. Krishna redirects attention to responsibility rather than reward. This is not detachment from effort, but detachment from obsession. Action becomes steadier when outcomes are released.",
+      "mythology_key": "Arjuna_Shiva"
+    },
+    {
+      "id": "2.48",
+      "chapter": 2,
+      "verse": 48,
+      "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।",
+      "transliteration": "Yoga-sthaḥ kuru karmāṇi saṅgaṁ tyaktvā dhanañjaya",
+      "translation": "Perform action with steadiness, abandoning attachment.",
+      "context": "Krishna defines balanced action.",
+      "relevant_for": [
+        "stress",
+        "overworking"
+      ],
+      "feeling": [
+        "tension"
+      ],
+      "explanation": "Balance is not withdrawal but composure. This verse encourages acting fully while remaining inwardly stable.",
+      "mythology_key": "Krishna_Govardhan"
+    },
+    {
+      "id": "2.50",
+      "chapter": 2,
+      "verse": 50,
+      "sanskrit": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते ।",
+      "transliteration": "Buddhi-yukto jahātīha ubhe sukṛta-duṣkṛte",
+      "translation": "Balanced intelligence releases fixation on reward and blame.",
+      "context": "Krishna explains equanimity.",
+      "relevant_for": [
+        "self-judgment",
+        "perfectionism"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Wisdom dissolves obsession with moral scoring.",
+      "mythology_key": "Vidura_Wisdom"
+    },
+    {
+      "id": "2.56",
+      "chapter": 2,
+      "verse": 56,
+      "sanskrit": "दुःखेष्वनुद्विग्नमनाः",
+      "transliteration": "Duḥkheṣv anudvigna-manāḥ",
+      "translation": "A calm mind remains undisturbed in sorrow.",
+      "context": "Krishna describes emotional maturity.",
+      "relevant_for": [
+        "grief processing"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Stability allows grief without collapse.",
+      "mythology_key": "Krishna_Gandhari_Curse"
+    },
+    {
+      "id": "2.62",
+      "chapter": 2,
+      "verse": 62,
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।",
+      "transliteration": "Dhyāyato viṣayān puṁsaḥ saṅgas teṣūpajāyate",
+      "translation": "Attachment arises from dwelling on desire.",
+      "context": "Krishna traces the origin of emotional bondage.",
+      "relevant_for": [
+        "obsession",
+        "addiction",
+        "emotional dependence"
+      ],
+      "feeling": [
+        "craving"
+      ],
+      "explanation": "What the mind repeatedly entertains quietly shapes behavior. Freedom begins with awareness of attention.",
+      "mythology_key": "Krishna_Kaliya"
+    },
+    {
+      "id": "2.64",
+      "chapter": 2,
+      "verse": 64,
+      "sanskrit": "रागद्वेषवियुक्तैस्तु",
+      "transliteration": "Rāga-dveṣa-viyuktais tu",
+      "translation": "Freedom comes from reducing attraction and aversion.",
+      "context": "Krishna explains emotional balance.",
+      "relevant_for": [
+        "emotional regulation",
+        "reactivity"
+      ],
+      "feeling": [
+        "balance"
+      ],
+      "explanation": "When extremes soften, clarity emerges naturally.",
+      "mythology_key": "Krishna_Sudakshina"
+    },
+    {
+      "id": "2.65",
+      "chapter": 2,
+      "verse": 65,
+      "sanskrit": "प्रसादे सर्वदुःखानां",
+      "transliteration": "Prasāde sarva-duḥkhānāṁ",
+      "translation": "Calm dissolves accumulated distress.",
+      "context": "Krishna links peace with mental clarity.",
+      "relevant_for": [
+        "chronic stress"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Sustained calm heals what effort cannot.",
+      "mythology_key": "Krishna_Ascension"
+    },
+    {
+      "id": "3.5",
+      "chapter": 3,
+      "verse": 5,
+      "sanskrit": "न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत् ।",
+      "transliteration": "Na hi kaścit kṣaṇam api jātu tiṣṭhaty akarma-kṛt",
+      "translation": "No one remains inactive even for a moment.",
+      "context": "Krishna explains the inevitability of action.",
+      "relevant_for": [
+        "avoidance",
+        "procrastination"
+      ],
+      "feeling": [
+        "restlessness"
+      ],
+      "explanation": "Even avoidance is a form of action. This verse encourages conscious engagement instead of denial.",
+      "mythology_key": "Bhishma_Vow"
+    },
+    {
+      "id": "3.7",
+      "chapter": 3,
+      "verse": 7,
+      "sanskrit": "यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन ।",
+      "transliteration": "Yas tv indriyāṇi manasā niyamyārabhate ’rjuna",
+      "translation": "Restraint paired with action leads to clarity.",
+      "context": "Krishna defines disciplined engagement.",
+      "relevant_for": [
+        "impulse control"
+      ],
+      "feeling": [
+        "control"
+      ],
+      "explanation": "Suppression fails; regulated engagement succeeds.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "3.8",
+      "chapter": 3,
+      "verse": 8,
+      "sanskrit": "नियतं कुरु कर्म त्वं",
+      "transliteration": "Niyataṁ kuru karma tvaṁ",
+      "translation": "Perform your necessary work.",
+      "context": "Krishna grounds action in responsibility.",
+      "relevant_for": [
+        "discipline",
+        "routine breakdown"
+      ],
+      "feeling": [
+        "grounding"
+      ],
+      "explanation": "Stability often begins with simple, necessary action.",
+      "mythology_key": "Vidura_Wisdom"
+    },
+    {
+      "id": "3.9",
+      "chapter": 3,
+      "verse": 9,
+      "sanskrit": "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः ।",
+      "transliteration": "Yajñārthāt karmaṇo ’nyatra loko ’yaṁ karma-bandhanaḥ",
+      "translation": "Action without purpose creates bondage.",
+      "context": "Krishna links intention with freedom.",
+      "relevant_for": [
+        "burnout",
+        "meaninglessness"
+      ],
+      "feeling": [
+        "emptiness"
+      ],
+      "explanation": "Effort disconnected from meaning drains vitality.",
+      "mythology_key": "Krishna_Gopis_Departure"
+    },
+    {
+      "id": "3.16",
+      "chapter": 3,
+      "verse": 16,
+      "sanskrit": "एवं प्रवर्तितं चक्रं",
+      "transliteration": "Evaṁ pravartitaṁ cakraṁ",
+      "translation": "Ignoring interconnected responsibility creates stagnation.",
+      "context": "Krishna explains cycles of action.",
+      "relevant_for": [
+        "social responsibility"
+      ],
+      "feeling": [
+        "accountability"
+      ],
+      "explanation": "Participation sustains systems.",
+      "mythology_key": "Krishna_Yadava_End"
+    },
+    {
+      "id": "3.20",
+      "chapter": 3,
+      "verse": 20,
+      "sanskrit": "कर्मणैव हि संसिद्धिमास्थिता जनकादयः ।",
+      "transliteration": "Karmaṇāiva hi saṁsiddhim āsthitā janakādayaḥ",
+      "translation": "Fulfillment is achieved through engaged action.",
+      "context": "Krishna cites exemplars of duty.",
+      "relevant_for": [
+        "doubt about effort"
+      ],
+      "feeling": [
+        "motivation"
+      ],
+      "explanation": "Withdrawal is not the only path to peace.",
+      "mythology_key": "Krishna_Bhishma_Arrowbed"
+    },
+    {
+      "id": "3.21",
+      "chapter": 3,
+      "verse": 21,
+      "sanskrit": "यद्यदाचरति श्रेष्ठः",
+      "transliteration": "Yad yad ācarati śreṣṭhaḥ",
+      "translation": "People follow the example set by leaders.",
+      "context": "Krishna emphasizes role modeling.",
+      "relevant_for": [
+        "leadership",
+        "responsibility"
+      ],
+      "feeling": [
+        "accountability"
+      ],
+      "explanation": "Influence carries invisible weight.",
+      "mythology_key": "Krishna_Kurukshetra_Peace"
+    },
+    {
+      "id": "3.27",
+      "chapter": 3,
+      "verse": 27,
+      "sanskrit": "प्रकृतेः क्रियमाणानि",
+      "transliteration": "Prakṛteḥ kriyamāṇāni",
+      "translation": "Actions arise from conditioning.",
+      "context": "Krishna explains agency and patterns.",
+      "relevant_for": [
+        "self-blame"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Understanding conditioning reduces harsh self-judgment.",
+      "mythology_key": "Krishna_Trivakra"
+    },
+    {
+      "id": "3.30",
+      "chapter": 3,
+      "verse": 30,
+      "sanskrit": "मयि सर्वाणि कर्माणि",
+      "transliteration": "Mayi sarvāṇi karmāṇi",
+      "translation": "Release ownership of action.",
+      "context": "Krishna explains surrender in action.",
+      "relevant_for": [
+        "control issues"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Ownership creates tension; release restores flow.",
+      "mythology_key": "Krishna_Balarama_Education"
+    },
+    {
+      "id": "3.33",
+      "chapter": 3,
+      "verse": 33,
+      "sanskrit": "सदृशं चेष्टते स्वस्याः",
+      "transliteration": "Sadṛśaṁ ceṣṭate svasyāḥ",
+      "translation": "People act according to nature.",
+      "context": "Krishna explains innate tendencies.",
+      "relevant_for": [
+        "self-acceptance"
+      ],
+      "feeling": [
+        "acceptance"
+      ],
+      "explanation": "Understanding nature reduces frustration.",
+      "mythology_key": "Krishna_Trivakra"
+    },
+    {
+      "id": "3.35",
+      "chapter": 3,
+      "verse": 35,
+      "sanskrit": "श्रेयान्स्वधर्मो विगुणः",
+      "transliteration": "Śreyān sva-dharmo viguṇaḥ",
+      "translation": "Better one’s own imperfect path than another’s perfect one.",
+      "context": "Krishna emphasizes authenticity.",
+      "relevant_for": [
+        "comparison",
+        "identity conflict"
+      ],
+      "feeling": [
+        "insecurity"
+      ],
+      "explanation": "Imitation creates instability. Authentic effort sustains growth.",
+      "mythology_key": "Eklavya_Sacrifice"
+    },
+    {
+      "id": "3.36",
+      "chapter": 3,
+      "verse": 36,
+      "sanskrit": "अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः ।",
+      "transliteration": "Atha kena prayukto ’yaṁ pāpaṁ carati pūruṣaḥ",
+      "translation": "What drives harmful action against one’s will?",
+      "context": "Arjuna questions inner conflict.",
+      "relevant_for": [
+        "self-sabotage",
+        "addiction"
+      ],
+      "feeling": [
+        "conflict"
+      ],
+      "explanation": "Understanding impulses weakens their grip.",
+      "mythology_key": "Krishna_Balarama_Divergence"
+    },
+    {
+      "id": "3.42",
+      "chapter": 3,
+      "verse": 42,
+      "sanskrit": "इन्द्रियाणि पराण्याहुः",
+      "transliteration": "Indriyāṇi parāṇy āhuḥ",
+      "translation": "Desire escalates from senses to identity.",
+      "context": "Krishna maps internal escalation.",
+      "relevant_for": [
+        "addiction",
+        "compulsive behavior"
+      ],
+      "feeling": [
+        "struggle"
+      ],
+      "explanation": "Unchecked desire moves upward, consuming agency.",
+      "mythology_key": "Krishna_Radha_Separation"
+    },
+    {
+      "id": "3.43",
+      "chapter": 3,
+      "verse": 43,
+      "sanskrit": "एवं बुद्धेः परं बुद्ध्वा",
+      "transliteration": "Evaṁ buddheḥ paraṁ buddhvā",
+      "translation": "Use understanding to steady desire.",
+      "context": "Krishna explains self-regulation.",
+      "relevant_for": [
+        "impulse control"
+      ],
+      "feeling": [
+        "control"
+      ],
+      "explanation": "Awareness precedes restraint.",
+      "mythology_key": "Krishna_Putana"
+    },
+    {
+      "id": "4.7",
+      "chapter": 4,
+      "verse": 7,
+      "sanskrit": "यदा यदा हि धर्मस्य",
+      "transliteration": "Yadā yadā hi dharmasya",
+      "translation": "When balance declines, corrective force arises.",
+      "context": "Krishna explains restoration of order.",
+      "relevant_for": [
+        "injustice",
+        "moral decline"
+      ],
+      "feeling": [
+        "resolve"
+      ],
+      "explanation": "Correction emerges when imbalance becomes unsustainable.",
+      "mythology_key": "Draupadi_Court"
+    },
+    {
+      "id": "4.10",
+      "chapter": 4,
+      "verse": 10,
+      "sanskrit": "वीतरागभयक्रोधा",
+      "transliteration": "Vīta-rāga-bhaya-krodhā",
+      "translation": "Freedom arises as fear and anger dissolve.",
+      "context": "Krishna describes liberated qualities.",
+      "relevant_for": [
+        "anger release"
+      ],
+      "feeling": [
+        "ease"
+      ],
+      "explanation": "Letting go restores inner space.",
+      "mythology_key": "Krishna_Sudakshina"
+    },
+    {
+      "id": "4.16",
+      "chapter": 4,
+      "verse": 16,
+      "sanskrit": "किं कर्म किमकर्मेति",
+      "transliteration": "Kiṁ karma kim akarmeti",
+      "translation": "What is action and what is inaction?",
+      "context": "Krishna acknowledges complexity of ethics.",
+      "relevant_for": [
+        "moral ambiguity"
+      ],
+      "feeling": [
+        "uncertainty"
+      ],
+      "explanation": "Not all choices are obvious. Discernment matters.",
+      "mythology_key": "Kunti_Karna_Revelation"
+    },
+    {
+      "id": "4.17",
+      "chapter": 4,
+      "verse": 17,
+      "sanskrit": "कर्मणो ह्यपि बोद्धव्यं",
+      "transliteration": "Karmaṇo hy api boddhavyaṁ",
+      "translation": "Action must be understood carefully.",
+      "context": "Krishna emphasizes nuance.",
+      "relevant_for": [
+        "ethical complexity"
+      ],
+      "feeling": [
+        "reflection"
+      ],
+      "explanation": "Not all actions are simple to judge.",
+      "mythology_key": "Arjuna_Agni_Khanda"
+    },
+    {
+      "id": "4.18",
+      "chapter": 4,
+      "verse": 18,
+      "sanskrit": "कर्मण्यकर्म यः पश्येत्",
+      "transliteration": "Karmaṇy akarma yaḥ paśyet",
+      "translation": "One who sees stillness within action is wise.",
+      "context": "Krishna describes mindful action.",
+      "relevant_for": [
+        "burnout",
+        "overexertion"
+      ],
+      "feeling": [
+        "fatigue"
+      ],
+      "explanation": "True action includes awareness. Motion without clarity exhausts.",
+      "mythology_key": "Bhishma_Vow"
+    },
+    {
+      "id": "4.20",
+      "chapter": 4,
+      "verse": 20,
+      "sanskrit": "त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः ।",
+      "transliteration": "Tyaktvā karma-phala-āsaṅgaṁ nitya-tṛpto nirāśrayaḥ",
+      "translation": "Releasing outcome-attachment brings steadiness.",
+      "context": "Krishna describes inner sufficiency.",
+      "relevant_for": [
+        "approval-seeking"
+      ],
+      "feeling": [
+        "stability"
+      ],
+      "explanation": "Fulfillment stabilizes effort.",
+      "mythology_key": "Krishna_Duryodhana_Choice"
+    },
+    {
+      "id": "4.33",
+      "chapter": 4,
+      "verse": 33,
+      "sanskrit": "श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः परन्तप ।",
+      "transliteration": "Śreyān dravya-mayād yajñāj jñāna-yajñaḥ parantapa",
+      "translation": "Understanding surpasses ritual.",
+      "context": "Krishna elevates insight over form.",
+      "relevant_for": [
+        "blind routine"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Meaning matters more than motion.",
+      "mythology_key": "Krishna_Balarama_Divergence"
+    },
+    {
+      "id": "4.38",
+      "chapter": 4,
+      "verse": 38,
+      "sanskrit": "न हि ज्ञानेन सदृशं",
+      "transliteration": "Na hi jñānena sadṛśaṁ",
+      "translation": "Nothing purifies like understanding.",
+      "context": "Knowledge as clarity, not information.",
+      "relevant_for": [
+        "self-growth",
+        "confusion"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Insight cleans distortion, not mistakes.",
+      "mythology_key": "Vidura_Wisdom"
+    },
+    {
+      "id": "4.39",
+      "chapter": 4,
+      "verse": 39,
+      "sanskrit": "श्रद्धावान्लभते ज्ञानं",
+      "transliteration": "Śraddhāvān labhate jñānaṁ",
+      "translation": "Trust sustains learning.",
+      "context": "Krishna links faith and insight.",
+      "relevant_for": [
+        "self-doubt",
+        "learning fatigue"
+      ],
+      "feeling": [
+        "trust"
+      ],
+      "explanation": "Belief stabilizes effort long enough for insight to emerge.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "4.41",
+      "chapter": 4,
+      "verse": 41,
+      "sanskrit": "योगसन्न्यस्तकर्माणं",
+      "transliteration": "Yoga-sannyasta-karmāṇaṁ",
+      "translation": "Releasing attachment resolves doubt.",
+      "context": "Krishna links detachment and clarity.",
+      "relevant_for": [
+        "overthinking"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Letting go simplifies decision-making.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "5.3",
+      "chapter": 5,
+      "verse": 3,
+      "sanskrit": "ज्ञेयः स नित्यसंन्यासी",
+      "transliteration": "Jñeyaḥ sa nitya-sannyāsī",
+      "translation": "True renunciation is inward.",
+      "context": "Krishna redefines renunciation.",
+      "relevant_for": [
+        "confusion about detachment"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Withdrawal is mental, not physical.",
+      "mythology_key": "Krishna_Shantanu_Ganga"
+    },
+    {
+      "id": "5.7",
+      "chapter": 5,
+      "verse": 7,
+      "sanskrit": "योगयुक्तो विशुद्धात्मा",
+      "transliteration": "Yoga-yukto viśuddhātmā",
+      "translation": "Balanced action purifies intention.",
+      "context": "Krishna on integrated living.",
+      "relevant_for": [
+        "burnout recovery"
+      ],
+      "feeling": [
+        "balance"
+      ],
+      "explanation": "Integration prevents exhaustion.",
+      "mythology_key": "Krishna_Trivakra"
+    },
+    {
+      "id": "5.8",
+      "chapter": 5,
+      "verse": 8,
+      "sanskrit": "नैव किञ्चित्करोमीति",
+      "transliteration": "Naiva kiñcit karomīti",
+      "translation": "Awareness separates self from action.",
+      "context": "Krishna explains inner witnessing.",
+      "relevant_for": [
+        "identity fusion"
+      ],
+      "feeling": [
+        "distance"
+      ],
+      "explanation": "Observation reduces emotional overload.",
+      "mythology_key": "Parikshit_Final_Week"
+    },
+    {
+      "id": "5.10",
+      "chapter": 5,
+      "verse": 10,
+      "sanskrit": "ब्रह्मण्याधाय कर्माणि",
+      "transliteration": "Brahmaṇy ādhāya karmāṇi",
+      "translation": "Offer action without attachment and remain untouched.",
+      "context": "Detached engagement.",
+      "relevant_for": [
+        "stress",
+        "work pressure"
+      ],
+      "feeling": [
+        "pressure"
+      ],
+      "explanation": "Detachment protects inner balance without reducing effort.",
+      "mythology_key": "Krishna_Govardhan"
+    },
+    {
+      "id": "5.12",
+      "chapter": 5,
+      "verse": 12,
+      "sanskrit": "युक्तः कर्मफलं त्यक्त्वा",
+      "transliteration": "Yuktaḥ karma-phalaṁ tyaktvā",
+      "translation": "Releasing outcomes brings peace.",
+      "context": "Krishna contrasts attachment and calm.",
+      "relevant_for": [
+        "performance anxiety"
+      ],
+      "feeling": [
+        "ease"
+      ],
+      "explanation": "Peace follows non-attachment.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "5.18",
+      "chapter": 5,
+      "verse": 18,
+      "sanskrit": "विद्याविनयसम्पन्ने",
+      "transliteration": "Vidyā-vinaya-sampanne",
+      "translation": "Clarity sees beyond labels.",
+      "context": "Krishna describes equal vision.",
+      "relevant_for": [
+        "bias",
+        "social comparison"
+      ],
+      "feeling": [
+        "equanimity"
+      ],
+      "explanation": "True understanding dissolves hierarchy.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "5.22",
+      "chapter": 5,
+      "verse": 22,
+      "sanskrit": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।",
+      "transliteration": "Ye hi saṁsparśa-jā bhogā duḥkha-yonaya eva te",
+      "translation": "Pleasures born of contact fade and disappoint.",
+      "context": "Krishna warns against sensory dependence.",
+      "relevant_for": [
+        "impulse control"
+      ],
+      "feeling": [
+        "disillusionment"
+      ],
+      "explanation": "Short-term pleasure often creates long-term cost.",
+      "mythology_key": "Krishna_Gopis_Departure"
+    },
+    {
+      "id": "5.23",
+      "chapter": 5,
+      "verse": 23,
+      "sanskrit": "शक्नोतीहैव यः सोढुं",
+      "transliteration": "Śaknotīhaiva yaḥ soḍhuṁ",
+      "translation": "Resisting impulse preserves freedom.",
+      "context": "Krishna speaks on restraint.",
+      "relevant_for": [
+        "anger control"
+      ],
+      "feeling": [
+        "restraint"
+      ],
+      "explanation": "Delayed reaction protects long-term peace.",
+      "mythology_key": "Draupadi_Keechaka"
+    },
+    {
+      "id": "5.25",
+      "chapter": 5,
+      "verse": 25,
+      "sanskrit": "लभन्ते ब्रह्मनिर्वाणम्",
+      "transliteration": "Labhante brahma-nirvāṇam",
+      "translation": "Peace emerges from inner alignment.",
+      "context": "Krishna describes inner liberation.",
+      "relevant_for": [
+        "inner peace"
+      ],
+      "feeling": [
+        "peace"
+      ],
+      "explanation": "Alignment replaces agitation.",
+      "mythology_key": "Krishna_Ascension"
+    },
+    {
+      "id": "6.1",
+      "chapter": 6,
+      "verse": 1,
+      "sanskrit": "अनाश्रितः कर्मफलं",
+      "transliteration": "Anāśritaḥ karma-phalaṁ",
+      "translation": "Act without dependence on reward.",
+      "context": "Krishna unifies action and meditation.",
+      "relevant_for": [
+        "burnout"
+      ],
+      "feeling": [
+        "lightness"
+      ],
+      "explanation": "Freedom increases efficiency.",
+      "mythology_key": "Krishna_Balarama_Education"
+    },
+    {
+      "id": "6.3",
+      "chapter": 6,
+      "verse": 3,
+      "sanskrit": "आरुरुक्षोर्मुनेर्योगं",
+      "transliteration": "Ārurukṣor muner yogaṁ",
+      "translation": "Action prepares the ground for stillness.",
+      "context": "Krishna links effort to meditation.",
+      "relevant_for": [
+        "impatience with practice"
+      ],
+      "feeling": [
+        "patience"
+      ],
+      "explanation": "Stillness matures through engagement, not avoidance.",
+      "mythology_key": "Krishna_Balarama_Rohini"
+    },
+    {
+      "id": "6.5",
+      "chapter": 6,
+      "verse": 5,
+      "sanskrit": "उद्धरेदात्मनाऽत्मानं",
+      "transliteration": "Uddhared ātmanā ’tmānaṁ",
+      "translation": "One must uplift oneself by oneself.",
+      "context": "Inner responsibility and self-regulation.",
+      "relevant_for": [
+        "burnout",
+        "helplessness"
+      ],
+      "feeling": [
+        "exhaustion"
+      ],
+      "explanation": "Recovery begins internally. Support helps, but effort starts within.",
+      "mythology_key": "Hanuman_Sanjeevani"
+    },
+    {
+      "id": "6.6",
+      "chapter": 6,
+      "verse": 6,
+      "sanskrit": "बन्धुरात्माऽत्मनस्तस्य",
+      "transliteration": "Bandhur ātmā ’tmanas tasya",
+      "translation": "The self can be friend or enemy.",
+      "context": "Self-mastery.",
+      "relevant_for": [
+        "self-sabotage",
+        "inner conflict"
+      ],
+      "feeling": [
+        "conflict"
+      ],
+      "explanation": "Inner dialogue determines stability.",
+      "mythology_key": "Hanuman_Sanjeevani"
+    },
+    {
+      "id": "6.8",
+      "chapter": 6,
+      "verse": 8,
+      "sanskrit": "ज्ञानविज्ञानतृप्तात्मा",
+      "transliteration": "Jñāna-vijñāna-tṛptātmā",
+      "translation": "Understanding stabilizes the self.",
+      "context": "Krishna describes balanced wisdom.",
+      "relevant_for": [
+        "inner stability"
+      ],
+      "feeling": [
+        "grounded"
+      ],
+      "explanation": "Knowledge integrated with experience steadies identity.",
+      "mythology_key": "Krishna_Putana"
+    },
+    {
+      "id": "6.9",
+      "chapter": 6,
+      "verse": 9,
+      "sanskrit": "सुहृन्मित्रार्युदासीन",
+      "transliteration": "Suhṛn-mitrāry-udāsīna",
+      "translation": "Equal regard stabilizes perception.",
+      "context": "Krishna defines balanced awareness.",
+      "relevant_for": [
+        "relationship conflict"
+      ],
+      "feeling": [
+        "neutrality"
+      ],
+      "explanation": "Impartiality reduces emotional turbulence.",
+      "mythology_key": "Balarama_River"
+    },
+    {
+      "id": "6.10",
+      "chapter": 6,
+      "verse": 10,
+      "sanskrit": "योगी युञ्जीत सततमात्मानं रहसि स्थितः ।",
+      "transliteration": "Yogī yuñjīta satatam ātmānaṁ rahasi sthitaḥ",
+      "translation": "Regular inner alignment restores balance.",
+      "context": "Krishna defines steady practice.",
+      "relevant_for": [
+        "mental noise"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Consistency stabilizes the mind.",
+      "mythology_key": "Parikshit_Final_Week"
+    },
+    {
+      "id": "6.16",
+      "chapter": 6,
+      "verse": 16,
+      "sanskrit": "नात्यश्नतस्तु योगोऽस्ति",
+      "transliteration": "Nātyaśnatas tu yogo ’sti",
+      "translation": "Balance in habits sustains clarity.",
+      "context": "Krishna defines moderation.",
+      "relevant_for": [
+        "burnout",
+        "lifestyle imbalance"
+      ],
+      "feeling": [
+        "fatigue"
+      ],
+      "explanation": "Excess disrupts stability.",
+      "mythology_key": "Karna_Charity"
+    },
+    {
+      "id": "6.17",
+      "chapter": 6,
+      "verse": 17,
+      "sanskrit": "युक्ताहारविहारस्य",
+      "transliteration": "Yuktāhāra-vihārasya",
+      "translation": "Balanced living reduces suffering.",
+      "context": "Practical discipline.",
+      "relevant_for": [
+        "stress management"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Simplicity restores energy.",
+      "mythology_key": "Karna_Charity"
+    },
+    {
+      "id": "6.23",
+      "chapter": 6,
+      "verse": 23,
+      "sanskrit": "तं विद्याद् दुःखसंयोगवियोगं",
+      "transliteration": "Taṁ vidyād duḥkha-saṁyoga-viyogaṁ",
+      "translation": "Freedom is release from recurring distress.",
+      "context": "Krishna defines lasting peace.",
+      "relevant_for": [
+        "chronic suffering"
+      ],
+      "feeling": [
+        "hope"
+      ],
+      "explanation": "Freedom is not absence of pain, but absence of bondage.",
+      "mythology_key": "Krishna_Radha_Separation"
+    },
+    {
+      "id": "6.25",
+      "chapter": 6,
+      "verse": 25,
+      "sanskrit": "शनैः शनैरुपरमेद्",
+      "transliteration": "Śanaiḥ śanair uparamed",
+      "translation": "Stability grows gradually.",
+      "context": "Krishna encourages patience.",
+      "relevant_for": [
+        "impatience with growth"
+      ],
+      "feeling": [
+        "patience"
+      ],
+      "explanation": "Progress compounds quietly.",
+      "mythology_key": "Krishna_Trivakra"
+    },
+    {
+      "id": "6.26",
+      "chapter": 6,
+      "verse": 26,
+      "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।",
+      "transliteration": "Yato yato niścarati manaś cañcalam asthiram",
+      "translation": "Wherever the restless mind wanders, bring it back.",
+      "context": "Meditative discipline.",
+      "relevant_for": [
+        "overthinking",
+        "distraction"
+      ],
+      "feeling": [
+        "restlessness"
+      ],
+      "explanation": "Control is gentle redirection, not force.",
+      "mythology_key": "Krishna_Kaliya"
+    },
+    {
+      "id": "6.29",
+      "chapter": 6,
+      "verse": 29,
+      "sanskrit": "सर्वभूतस्थमात्मानं",
+      "transliteration": "Sarva-bhūta-stham ātmānaṁ",
+      "translation": "Seeing oneself in others dissolves isolation.",
+      "context": "Krishna describes expanded awareness.",
+      "relevant_for": [
+        "loneliness"
+      ],
+      "feeling": [
+        "connection"
+      ],
+      "explanation": "Connection reduces existential fear.",
+      "mythology_key": "Krishna_Gopis_Departure"
+    },
+    {
+      "id": "6.32",
+      "chapter": 6,
+      "verse": 32,
+      "sanskrit": "आत्मौपम्येन सर्वत्र",
+      "transliteration": "Ātmaupamyena sarvatra",
+      "translation": "Seeing oneself in others reduces harm.",
+      "context": "Krishna describes empathy.",
+      "relevant_for": [
+        "compassion development"
+      ],
+      "feeling": [
+        "empathy"
+      ],
+      "explanation": "Empathy stabilizes social interaction.",
+      "mythology_key": "Krishna_Putana"
+    },
+    {
+      "id": "6.35",
+      "chapter": 6,
+      "verse": 35,
+      "sanskrit": "असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।",
+      "transliteration": "Asaṁśayaṁ mahā-bāho mano durnigrahaṁ calam",
+      "translation": "The mind is restless and difficult to restrain.",
+      "context": "Krishna acknowledges Arjuna’s concern about controlling the mind.",
+      "relevant_for": [
+        "overthinking",
+        "mental fatigue",
+        "meditation difficulty"
+      ],
+      "feeling": [
+        "frustration"
+      ],
+      "explanation": "Krishna validates the struggle instead of dismissing it. Mastery of the mind is not instant; it is gradual. Progress comes through patience and repeated practice, not self-criticism.",
+      "mythology_key": "Krishna_Kaliya"
+    },
+    {
+      "id": "7.3",
+      "chapter": 7,
+      "verse": 3,
+      "sanskrit": "मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये ।",
+      "transliteration": "Manuṣyāṇāṁ sahasreṣu kaścid yatati siddhaye",
+      "translation": "Among thousands, few strive for clarity.",
+      "context": "Krishna explains why wisdom is rare.",
+      "relevant_for": [
+        "self-doubt",
+        "feeling behind others"
+      ],
+      "feeling": [
+        "discouragement"
+      ],
+      "explanation": "This verse normalizes struggle. Difficulty does not mean inadequacy; it means the path is demanding.",
+      "mythology_key": "Bhishma_Vow"
+    },
+    {
+      "id": "7.14",
+      "chapter": 7,
+      "verse": 14,
+      "sanskrit": "दैवी ह्येषा गुणमयी",
+      "transliteration": "Daivī hy eṣā guṇamayī",
+      "translation": "Mental patterns are difficult to transcend.",
+      "context": "Krishna explains conditioning.",
+      "relevant_for": [
+        "habit change",
+        "addiction"
+      ],
+      "feeling": [
+        "struggle"
+      ],
+      "explanation": "Awareness weakens conditioning.",
+      "mythology_key": "Ashwatthama_Night"
+    },
+    {
+      "id": "7.15",
+      "chapter": 7,
+      "verse": 15,
+      "sanskrit": "न मां दुष्कृतिनो मूढाः",
+      "transliteration": "Na māṁ duṣkṛtino mūḍhāḥ",
+      "translation": "Confusion blocks insight.",
+      "context": "Krishna explains resistance to clarity.",
+      "relevant_for": [
+        "self-sabotage"
+      ],
+      "feeling": [
+        "blockage"
+      ],
+      "explanation": "Avoidance sustains confusion.",
+      "mythology_key": "Krishna_Kamsa_End"
+    },
+    {
+      "id": "7.16",
+      "chapter": 7,
+      "verse": 16,
+      "sanskrit": "चतुर्विधा भजन्ते मां",
+      "transliteration": "Catur-vidhā bhajante māṁ",
+      "translation": "People seek meaning for different reasons.",
+      "context": "Krishna acknowledges diverse motivations.",
+      "relevant_for": [
+        "self-judgment"
+      ],
+      "feeling": [
+        "acceptance"
+      ],
+      "explanation": "Growth does not require perfect motives.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "7.17",
+      "chapter": 7,
+      "verse": 17,
+      "sanskrit": "तेषां ज्ञानी नित्ययुक्त",
+      "transliteration": "Teṣāṁ jñānī nitya-yukta",
+      "translation": "Consistency deepens understanding.",
+      "context": "Krishna praises steady engagement.",
+      "relevant_for": [
+        "long-term practice"
+      ],
+      "feeling": [
+        "commitment"
+      ],
+      "explanation": "Depth emerges through continuity.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "7.18",
+      "chapter": 7,
+      "verse": 18,
+      "sanskrit": "उदाराः सर्व एवैत",
+      "transliteration": "Udārāḥ sarva evaite",
+      "translation": "Sincere effort matters, regardless of motive.",
+      "context": "Krishna acknowledges diverse seekers.",
+      "relevant_for": [
+        "self-criticism"
+      ],
+      "feeling": [
+        "acceptance"
+      ],
+      "explanation": "Growth does not require perfect intention.",
+      "mythology_key": "Krishna_Duryodhana_Choice"
+    },
+    {
+      "id": "7.19",
+      "chapter": 7,
+      "verse": 19,
+      "sanskrit": "बहूनां जन्मनामन्ते",
+      "transliteration": "Bahūnāṁ janmanām ante",
+      "translation": "Clarity matures slowly.",
+      "context": "Krishna describes gradual realization.",
+      "relevant_for": [
+        "impatience",
+        "long-term growth"
+      ],
+      "feeling": [
+        "patience"
+      ],
+      "explanation": "Growth is cumulative, not instant.",
+      "mythology_key": "Parikshit_Curse"
+    },
+    {
+      "id": "7.27",
+      "chapter": 7,
+      "verse": 27,
+      "sanskrit": "इच्छाद्वेषसमुत्थेन",
+      "transliteration": "Icchā-dveṣa-samutthena",
+      "translation": "Desire and aversion distort clarity.",
+      "context": "Krishna explains confusion.",
+      "relevant_for": [
+        "bias awareness"
+      ],
+      "feeling": [
+        "insight"
+      ],
+      "explanation": "Strong preferences cloud judgment.",
+      "mythology_key": "Krishna_Sudakshina"
+    },
+    {
+      "id": "8.3",
+      "chapter": 8,
+      "verse": 3,
+      "sanskrit": "अक्षरं ब्रह्म परमं",
+      "transliteration": "Akṣaraṁ brahma paramaṁ",
+      "translation": "Underlying reality remains unchanged.",
+      "context": "Krishna explains permanence amid change.",
+      "relevant_for": [
+        "fear of loss"
+      ],
+      "feeling": [
+        "assurance"
+      ],
+      "explanation": "Stability exists beneath motion.",
+      "mythology_key": "Parikshit_Final_Week"
+    },
+    {
+      "id": "8.6",
+      "chapter": 8,
+      "verse": 6,
+      "sanskrit": "यं यं वापि स्मरन्भावं",
+      "transliteration": "Yaṁ yaṁ vāpi smaran bhāvaṁ",
+      "translation": "What you dwell on shapes your direction.",
+      "context": "Krishna links memory and trajectory.",
+      "relevant_for": [
+        "rumination"
+      ],
+      "feeling": [
+        "awareness"
+      ],
+      "explanation": "Repeated focus becomes identity.",
+      "mythology_key": "Krishna_Radha_Separation"
+    },
+    {
+      "id": "8.7",
+      "chapter": 8,
+      "verse": 7,
+      "sanskrit": "तस्मात्सर्वेषु कालेषु",
+      "transliteration": "Tasmāt sarveṣu kāleṣu",
+      "translation": "Remember clarity while performing duty.",
+      "context": "Integration of action and awareness.",
+      "relevant_for": [
+        "pressure situations"
+      ],
+      "feeling": [
+        "focus"
+      ],
+      "explanation": "Presence stabilizes performance.",
+      "mythology_key": "Abhimanyu_Chakravyuha"
+    },
+    {
+      "id": "8.15",
+      "chapter": 8,
+      "verse": 15,
+      "sanskrit": "मामुपेत्य पुनर्जन्म",
+      "transliteration": "Mām upetya punar-janma",
+      "translation": "Release from repetitive suffering.",
+      "context": "Krishna speaks of liberation.",
+      "relevant_for": [
+        "existential fatigue"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Freedom means breaking recurring patterns.",
+      "mythology_key": "Krishna_Muchukunda"
+    },
+    {
+      "id": "9.1",
+      "chapter": 9,
+      "verse": 1,
+      "sanskrit": "इदं तु ते गुह्यतमं",
+      "transliteration": "Idaṁ tu te guhyatamaṁ",
+      "translation": "Wisdom is shared with readiness.",
+      "context": "Krishna speaks of trust.",
+      "relevant_for": [
+        "learning readiness"
+      ],
+      "feeling": [
+        "attention"
+      ],
+      "explanation": "Depth requires openness.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "9.16",
+      "chapter": 9,
+      "verse": 16,
+      "sanskrit": "अहं क्रतुरहं यज्ञः",
+      "transliteration": "Ahaṁ kratur ahaṁ yajñaḥ",
+      "translation": "Meaning pervades all action.",
+      "context": "Krishna expands perspective.",
+      "relevant_for": [
+        "meaning crisis"
+      ],
+      "feeling": [
+        "awe"
+      ],
+      "explanation": "Purpose is not isolated—it is embedded.",
+      "mythology_key": "Arjuna_Krishna_Vishvarupa"
+    },
+    {
+      "id": "9.22",
+      "chapter": 9,
+      "verse": 22,
+      "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।",
+      "transliteration": "Ananyāś cintayanto māṁ ye janāḥ paryupāsate",
+      "translation": "Those who remain steady are supported.",
+      "context": "Krishna speaks about trust and consistency.",
+      "relevant_for": [
+        "uncertainty",
+        "trust issues"
+      ],
+      "feeling": [
+        "hope"
+      ],
+      "explanation": "Stability invites support. This verse encourages consistency rather than panic.",
+      "mythology_key": "Krishna_Sudama"
+    },
+    {
+      "id": "9.26",
+      "chapter": 9,
+      "verse": 26,
+      "sanskrit": "पत्रं पुष्पं फलं तोयं",
+      "transliteration": "Patraṁ puṣpaṁ phalaṁ toyaṁ",
+      "translation": "Sincere offering outweighs grandeur.",
+      "context": "Krishna emphasizes intention.",
+      "relevant_for": [
+        "perfectionism"
+      ],
+      "feeling": [
+        "simplicity"
+      ],
+      "explanation": "Meaning lies in sincerity, not scale.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "9.27",
+      "chapter": 9,
+      "verse": 27,
+      "sanskrit": "यत्करोषि यदश्नासि",
+      "transliteration": "Yat karoṣi yad aśnāsi",
+      "translation": "Every action can carry meaning.",
+      "context": "Krishna integrates daily life with purpose.",
+      "relevant_for": [
+        "routine fatigue"
+      ],
+      "feeling": [
+        "renewal"
+      ],
+      "explanation": "Purpose transforms ordinary effort.",
+      "mythology_key": "Krishna_Bhishma_Arrowbed"
+    },
+    {
+      "id": "9.29",
+      "chapter": 9,
+      "verse": 29,
+      "sanskrit": "समोऽहं सर्वभूतेषु",
+      "transliteration": "Samo ’haṁ sarva-bhūteṣu",
+      "translation": "Clarity does not discriminate.",
+      "context": "Krishna on impartiality.",
+      "relevant_for": [
+        "bias",
+        "resentment"
+      ],
+      "feeling": [
+        "equanimity"
+      ],
+      "explanation": "Objectivity restores fairness.",
+      "mythology_key": "Gandhari_Blindfold"
+    },
+    {
+      "id": "9.30",
+      "chapter": 9,
+      "verse": 30,
+      "sanskrit": "अपि चेत्सुदुराचारो",
+      "transliteration": "Api cet sudurācāro",
+      "translation": "Sincere intent outweighs past mistakes.",
+      "context": "Krishna emphasizes redemption.",
+      "relevant_for": [
+        "guilt",
+        "self-forgiveness"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Direction matters more than history.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "9.34",
+      "chapter": 9,
+      "verse": 34,
+      "sanskrit": "मन्मना भव मद्भक्तो",
+      "transliteration": "Man-manā bhava mad-bhakto",
+      "translation": "Let focus guide action.",
+      "context": "Krishna summarizes practice.",
+      "relevant_for": [
+        "scattered attention"
+      ],
+      "feeling": [
+        "focus"
+      ],
+      "explanation": "Sustained attention stabilizes life.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "10.4",
+      "chapter": 10,
+      "verse": 4,
+      "sanskrit": "बुद्धिर्ज्ञानमसम्मोहः",
+      "transliteration": "Buddhir jñānam asammohaḥ",
+      "translation": "Clarity, understanding, and freedom from confusion arise from balance.",
+      "context": "Krishna lists inner qualities.",
+      "relevant_for": [
+        "self-development",
+        "mental clarity"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Wisdom is not sudden insight but accumulated balance.",
+      "mythology_key": "Yudhishthira_Yaksha"
+    },
+    {
+      "id": "10.9",
+      "chapter": 10,
+      "verse": 9,
+      "sanskrit": "मच्चित्ता मद्गतप्राणा",
+      "transliteration": "Mac-cittā mad-gata-prāṇā",
+      "translation": "Shared meaning nourishes connection.",
+      "context": "Krishna describes sustained alignment.",
+      "relevant_for": [
+        "belonging"
+      ],
+      "feeling": [
+        "warmth"
+      ],
+      "explanation": "Connection deepens through shared focus.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "10.10",
+      "chapter": 10,
+      "verse": 10,
+      "sanskrit": "तेषां सततयुक्तानां",
+      "transliteration": "Teṣāṁ satata-yuktānāṁ",
+      "translation": "Consistency invites insight.",
+      "context": "Krishna on steady effort.",
+      "relevant_for": [
+        "long-term growth"
+      ],
+      "feeling": [
+        "trust"
+      ],
+      "explanation": "Insight grows quietly through repetition.",
+      "mythology_key": "Krishna_Gita_Undelivered"
+    },
+    {
+      "id": "10.11",
+      "chapter": 10,
+      "verse": 11,
+      "sanskrit": "तेषामेवानुकम्पार्थम्",
+      "transliteration": "Teṣām evānukampārtham",
+      "translation": "Clarity arises through compassion.",
+      "context": "Krishna explains inner illumination.",
+      "relevant_for": [
+        "self-compassion"
+      ],
+      "feeling": [
+        "warmth"
+      ],
+      "explanation": "Gentleness invites insight.",
+      "mythology_key": "Krishna_Trivakra"
+    },
+    {
+      "id": "10.20",
+      "chapter": 10,
+      "verse": 20,
+      "sanskrit": "अहमात्मा गुडाकेश",
+      "transliteration": "Aham ātmā guḍākeśa",
+      "translation": "Clarity resides within.",
+      "context": "Krishna points inward.",
+      "relevant_for": [
+        "self-trust"
+      ],
+      "feeling": [
+        "assurance"
+      ],
+      "explanation": "Guidance emerges internally.",
+      "mythology_key": "Sahadeva_Wisdom_Silence"
+    },
+    {
+      "id": "10.36",
+      "chapter": 10,
+      "verse": 36,
+      "sanskrit": "द्यूतं छलयतामस्मि",
+      "transliteration": "Dyūtaṁ chalayatām asmi",
+      "translation": "Deception reveals attachment.",
+      "context": "Krishna notes hidden impulses.",
+      "relevant_for": [
+        "self-deception"
+      ],
+      "feeling": [
+        "unease"
+      ],
+      "explanation": "Avoidance often hides fear.",
+      "mythology_key": "Draupadi_Forest_Insult"
+    },
+    {
+      "id": "11.8",
+      "chapter": 11,
+      "verse": 8,
+      "sanskrit": "न तु मां शक्यसे द्रष्टुमनेनैव स्वचक्षुषा ।",
+      "transliteration": "Na tu māṁ śakyase draṣṭum anenaiva sva-cakṣuṣā",
+      "translation": "You cannot perceive this reality with ordinary vision.",
+      "context": "Krishna prepares Arjuna for the universal form.",
+      "relevant_for": [
+        "overwhelm",
+        "existential shock"
+      ],
+      "feeling": [
+        "awe",
+        "fear"
+      ],
+      "explanation": "Some truths exceed ordinary perception. This verse reminds us that growth often requires a new lens, not more effort.",
+      "mythology_key": "Arjuna_Krishna_Vishvarupa"
+    },
+    {
+      "id": "11.12",
+      "chapter": 11,
+      "verse": 12,
+      "sanskrit": "दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता ।",
+      "transliteration": "Divi sūrya-sahasrasya bhaved yugapad utthitā",
+      "translation": "If a thousand suns rose at once, such was that vision.",
+      "context": "Arjuna describes the overwhelming sight.",
+      "relevant_for": [
+        "existential anxiety",
+        "loss of grounding"
+      ],
+      "feeling": [
+        "overwhelm"
+      ],
+      "explanation": "Magnitude can destabilize meaning. Understanding must be scaled to human limits.",
+      "mythology_key": "Arjuna_Krishna_Vishvarupa"
+    },
+    {
+      "id": "11.32",
+      "chapter": 11,
+      "verse": 32,
+      "sanskrit": "कालोऽस्मि लोकक्षयकृत्",
+      "transliteration": "Kālo ’smi loka-kṣaya-kṛt",
+      "translation": "I am time, the force of change.",
+      "context": "Krishna reveals impermanence.",
+      "relevant_for": [
+        "fear of change",
+        "existential anxiety"
+      ],
+      "feeling": [
+        "awe",
+        "fear"
+      ],
+      "explanation": "Change is inevitable. Resistance increases suffering; understanding restores perspective.",
+      "mythology_key": "Rama_Ravana"
+    },
+    {
+      "id": "11.33",
+      "chapter": 11,
+      "verse": 33,
+      "sanskrit": "तस्मात्त्वमुत्तिष्ठ",
+      "transliteration": "Tasmāt tvam uttiṣṭha",
+      "translation": "Rise and act.",
+      "context": "Krishna urges action after revelation.",
+      "relevant_for": [
+        "hesitation",
+        "fear of action"
+      ],
+      "feeling": [
+        "resolve"
+      ],
+      "explanation": "Understanding demands response.",
+      "mythology_key": "Krishna_Kurukshetra_Peace"
+    },
+    {
+      "id": "11.45",
+      "chapter": 11,
+      "verse": 45,
+      "sanskrit": "दृष्ट्वेदं मानुषं रूपं",
+      "transliteration": "Dṛṣṭvedam mānuṣaṁ rūpaṁ",
+      "translation": "Seeing your human form again, I am relieved.",
+      "context": "Arjuna asks Krishna to return to familiarity.",
+      "relevant_for": [
+        "grounding",
+        "emotional regulation"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Familiarity restores balance after shock. Stability matters as much as insight.",
+      "mythology_key": "Arjuna_Krishna_Vishvarupa"
+    },
+    {
+      "id": "12.3",
+      "chapter": 12,
+      "verse": 3,
+      "sanskrit": "ये त्वक्षरमनिर्देश्यम्",
+      "transliteration": "Ye tv akṣaram anirdeśyam",
+      "translation": "Some pursue the abstract.",
+      "context": "Krishna acknowledges different paths.",
+      "relevant_for": [
+        "spiritual comparison"
+      ],
+      "feeling": [
+        "doubt"
+      ],
+      "explanation": "Different temperaments require different methods.",
+      "mythology_key": "Krishna_Rukmini_Letter"
+    },
+    {
+      "id": "12.4",
+      "chapter": 12,
+      "verse": 4,
+      "sanskrit": "सन्नियम्येन्द्रियग्रामं",
+      "transliteration": "Sanniyamyendriya-grāmaṁ",
+      "translation": "Restraint stabilizes awareness.",
+      "context": "Krishna explains inner discipline.",
+      "relevant_for": [
+        "impulse control",
+        "emotional regulation"
+      ],
+      "feeling": [
+        "steadiness"
+      ],
+      "explanation": "Discipline is protection, not suppression.",
+      "mythology_key": "Krishna_Balarama_Divergence"
+    },
+    {
+      "id": "12.5",
+      "chapter": 12,
+      "verse": 5,
+      "sanskrit": "क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम् ।",
+      "transliteration": "Kleśo ’dhikataras teṣām avyaktāsakta-cetasām",
+      "translation": "The path of abstraction is difficult for most.",
+      "context": "Krishna acknowledges practical limitations.",
+      "relevant_for": [
+        "spiritual confusion",
+        "over-idealization"
+      ],
+      "feeling": [
+        "frustration"
+      ],
+      "explanation": "Wisdom must meet people where they are. Unrealistic ideals often create guilt rather than growth.",
+      "mythology_key": "Krishna_Gita_Undelivered"
+    },
+    {
+      "id": "12.6",
+      "chapter": 12,
+      "verse": 6,
+      "sanskrit": "ये तु सर्वाणि कर्माणि",
+      "transliteration": "Ye tu sarvāṇi karmāṇi",
+      "translation": "Daily life can carry devotion.",
+      "context": "Krishna integrates work and meaning.",
+      "relevant_for": [
+        "routine fatigue"
+      ],
+      "feeling": [
+        "renewal"
+      ],
+      "explanation": "Meaning transforms repetition.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "12.13",
+      "chapter": 12,
+      "verse": 13,
+      "sanskrit": "अद्वेष्टा सर्वभूतानां",
+      "transliteration": "Adveṣṭā sarva-bhūtānāṁ",
+      "translation": "One who bears no hatred toward any being.",
+      "context": "Qualities of emotional maturity.",
+      "relevant_for": [
+        "anger issues",
+        "resentment"
+      ],
+      "feeling": [
+        "compassion"
+      ],
+      "explanation": "Hatred binds more tightly than attachment. Freedom begins with goodwill.",
+      "mythology_key": "Draupadi_Court"
+    },
+    {
+      "id": "12.14",
+      "chapter": 12,
+      "verse": 14,
+      "sanskrit": "सन्तुष्टः सततं योगी",
+      "transliteration": "Santuṣṭaḥ satataṁ yogī",
+      "translation": "Contentment sustains steadiness.",
+      "context": "Krishna describes inner sufficiency.",
+      "relevant_for": [
+        "comparison",
+        "chronic dissatisfaction"
+      ],
+      "feeling": [
+        "contentment"
+      ],
+      "explanation": "Contentment is not stagnation; it is emotional stability.",
+      "mythology_key": "Krishna_Sudama"
+    },
+    {
+      "id": "12.15",
+      "chapter": 12,
+      "verse": 15,
+      "sanskrit": "यस्मान्नोद्विजते लोको",
+      "transliteration": "Yasmān nodvijate loko",
+      "translation": "One who does not disturb others and is not disturbed by them.",
+      "context": "Krishna describes a steady person.",
+      "relevant_for": [
+        "conflict management",
+        "emotional regulation"
+      ],
+      "feeling": [
+        "peace"
+      ],
+      "explanation": "Emotional maturity shows in calm presence, not withdrawal.",
+      "mythology_key": "Krishna_Govardhan"
+    },
+    {
+      "id": "12.16",
+      "chapter": 12,
+      "verse": 16,
+      "sanskrit": "अनपेक्षः शुचिर्दक्षः",
+      "transliteration": "Anapekṣaḥ śucir dakṣaḥ",
+      "translation": "Independent, clean in intent, and efficient.",
+      "context": "Qualities of devotion in action.",
+      "relevant_for": [
+        "work ethics",
+        "self-respect"
+      ],
+      "feeling": [
+        "confidence"
+      ],
+      "explanation": "Freedom grows when dependence on approval fades.",
+      "mythology_key": "Krishna_Sudama"
+    },
+    {
+      "id": "12.17",
+      "chapter": 12,
+      "verse": 17,
+      "sanskrit": "यो न हृष्यति न द्वेष्टि",
+      "transliteration": "Yo na hṛṣyati na dveṣṭi",
+      "translation": "One who neither clings nor resents.",
+      "context": "Balanced emotional life.",
+      "relevant_for": [
+        "emotional swings",
+        "attachment"
+      ],
+      "feeling": [
+        "stability"
+      ],
+      "explanation": "Equanimity is freedom from extremes.",
+      "mythology_key": "Krishna_Kaliya"
+    },
+    {
+      "id": "12.18",
+      "chapter": 12,
+      "verse": 18,
+      "sanskrit": "समः शत्रौ च मित्रे च",
+      "transliteration": "Samaḥ śatrau ca mitre ca",
+      "translation": "Balanced toward friend and foe alike.",
+      "context": "Krishna defines emotional impartiality.",
+      "relevant_for": [
+        "conflict resolution"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Neutrality reduces reactive behavior.",
+      "mythology_key": "Bhima_Duryodhana_Final"
+    },
+    {
+      "id": "12.19",
+      "chapter": 12,
+      "verse": 19,
+      "sanskrit": "तुल्यनिन्दास्तुतिर्मौनी",
+      "transliteration": "Tulya-nindā-stutir maunī",
+      "translation": "Unaffected by praise or criticism.",
+      "context": "Krishna describes inner independence.",
+      "relevant_for": [
+        "people-pleasing",
+        "criticism sensitivity"
+      ],
+      "feeling": [
+        "independence"
+      ],
+      "explanation": "External validation loses power when self-trust grows.",
+      "mythology_key": "Yudhishthira_Ashwamedha"
+    },
+    {
+      "id": "13.7",
+      "chapter": 13,
+      "verse": 7,
+      "sanskrit": "महाभूतान्यहङ्कारो",
+      "transliteration": "Mahā-bhūtāny ahaṅkāro",
+      "translation": "Identity is shaped by elements and perception.",
+      "context": "Krishna explains the field of experience.",
+      "relevant_for": [
+        "identity confusion"
+      ],
+      "feeling": [
+        "curiosity"
+      ],
+      "explanation": "Seeing components loosens fixation on self-image.",
+      "mythology_key": "Krishna_Shantanu_Ganga"
+    },
+    {
+      "id": "13.8",
+      "chapter": 13,
+      "verse": 8,
+      "sanskrit": "अमानित्वमदम्भित्वम्",
+      "transliteration": "Amānitvam adambhitvam",
+      "translation": "Humility and authenticity are foundations of clarity.",
+      "context": "Krishna lists knowledge-based virtues.",
+      "relevant_for": [
+        "ego issues",
+        "false identity"
+      ],
+      "feeling": [
+        "groundedness"
+      ],
+      "explanation": "Growth accelerates when pretense drops.",
+      "mythology_key": "Gandhari_Blindfold"
+    },
+    {
+      "id": "13.9",
+      "chapter": 13,
+      "verse": 9,
+      "sanskrit": "असक्तिरनभिष्वङ्गः",
+      "transliteration": "Asaktir anabhiṣvaṅgaḥ",
+      "translation": "Non-clinging prevents distortion.",
+      "context": "Detachment as clarity.",
+      "relevant_for": [
+        "attachment",
+        "relationship anxiety"
+      ],
+      "feeling": [
+        "stability"
+      ],
+      "explanation": "Love deepens when possession fades.",
+      "mythology_key": "Krishna_Kurukshetra_Peace"
+    },
+    {
+      "id": "13.11",
+      "chapter": 13,
+      "verse": 11,
+      "sanskrit": "मयि चानन्ययोगेन",
+      "transliteration": "Mayi cānanya-yogena",
+      "translation": "Undivided focus clarifies perception.",
+      "context": "Krishna highlights sustained attention.",
+      "relevant_for": [
+        "distraction",
+        "fragmented focus"
+      ],
+      "feeling": [
+        "focus"
+      ],
+      "explanation": "Depth replaces scattered effort.",
+      "mythology_key": "Krishna_Rukmini_Letter"
+    },
+    {
+      "id": "13.22",
+      "chapter": 13,
+      "verse": 22,
+      "sanskrit": "पुरुषः प्रकृतिस्थो हि",
+      "transliteration": "Puruṣaḥ prakṛti-stho hi",
+      "translation": "Awareness witnesses conditioning.",
+      "context": "Observer and experience.",
+      "relevant_for": [
+        "self-awareness"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Observation loosens identification.",
+      "mythology_key": "Sanjaya_Vision"
+    },
+    {
+      "id": "13.24",
+      "chapter": 13,
+      "verse": 24,
+      "sanskrit": "ध्यानेनात्मनि पश्यन्ति",
+      "transliteration": "Dhyānenātmani paśyanti",
+      "translation": "Observation reveals truth.",
+      "context": "Krishna describes self-inquiry.",
+      "relevant_for": [
+        "self-awareness"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Seeing clearly reduces distortion.",
+      "mythology_key": "Yudhishthira_Dog"
+    },
+    {
+      "id": "13.27",
+      "chapter": 13,
+      "verse": 27,
+      "sanskrit": "समं सर्वेषु भूतेषु",
+      "transliteration": "Samaṁ sarveṣu bhūteṣu",
+      "translation": "Seeing equality reduces harm.",
+      "context": "Krishna on equal vision.",
+      "relevant_for": [
+        "bias reduction"
+      ],
+      "feeling": [
+        "fairness"
+      ],
+      "explanation": "Equality stabilizes judgment.",
+      "mythology_key": "Krishna_Putana"
+    },
+    {
+      "id": "13.29",
+      "chapter": 13,
+      "verse": 29,
+      "sanskrit": "समं पश्यन्हि सर्वत्र",
+      "transliteration": "Samaṁ paśyan hi sarvatra",
+      "translation": "Equal vision dissolves division.",
+      "context": "Krishna explains non-harm.",
+      "relevant_for": [
+        "conflict resolution"
+      ],
+      "feeling": [
+        "fairness"
+      ],
+      "explanation": "Equality stabilizes interaction.",
+      "mythology_key": "Krishna_Putana"
+    },
+    {
+      "id": "14.1",
+      "chapter": 14,
+      "verse": 1,
+      "sanskrit": "परं भूयः प्रवक्ष्यामि",
+      "transliteration": "Paraṁ bhūyaḥ pravakṣyāmi",
+      "translation": "Krishna prepares to explain deeper conditioning.",
+      "context": "Introduction to mental modes.",
+      "relevant_for": [
+        "self-analysis",
+        "behavior patterns"
+      ],
+      "feeling": [
+        "curiosity"
+      ],
+      "explanation": "Understanding patterns precedes freedom.",
+      "mythology_key": "Vidura_Wisdom"
+    },
+    {
+      "id": "14.3",
+      "chapter": 14,
+      "verse": 3,
+      "sanskrit": "मम योनिर्महद्ब्रह्म",
+      "transliteration": "Mama yonir mahad brahma",
+      "translation": "All forms arise from a common ground.",
+      "context": "Krishna explains shared origin.",
+      "relevant_for": [
+        "division awareness"
+      ],
+      "feeling": [
+        "connection"
+      ],
+      "explanation": "Shared origin reduces alienation.",
+      "mythology_key": "Krishna_Yadava_End"
+    },
+    {
+      "id": "14.19",
+      "chapter": 14,
+      "verse": 19,
+      "sanskrit": "नान्यं गुणेभ्यः कर्तारं",
+      "transliteration": "Nānyaṁ guṇebhyaḥ kartāraṁ",
+      "translation": "Actions arise from conditioning.",
+      "context": "Krishna explains the gunas.",
+      "relevant_for": [
+        "self-blame"
+      ],
+      "feeling": [
+        "forgiveness"
+      ],
+      "explanation": "Understanding patterns reduces harsh judgment.",
+      "mythology_key": "Parikshit_Final_Week"
+    },
+    {
+      "id": "14.22",
+      "chapter": 14,
+      "verse": 22,
+      "sanskrit": "प्रकाशं च प्रवृत्तिं च",
+      "transliteration": "Prakāśaṁ ca pravṛttiṁ ca",
+      "translation": "One who remains steady through mental states.",
+      "context": "Transcending mental modes.",
+      "relevant_for": [
+        "mood swings",
+        "self-awareness"
+      ],
+      "feeling": [
+        "neutrality"
+      ],
+      "explanation": "Observation replaces identification.",
+      "mythology_key": "Markandeya_Death"
+    },
+    {
+      "id": "14.23",
+      "chapter": 14,
+      "verse": 23,
+      "sanskrit": "उदासीनवदासीनो",
+      "transliteration": "Udāsīna-vad āsīno",
+      "translation": "One who watches without being shaken.",
+      "context": "Witness consciousness.",
+      "relevant_for": [
+        "emotional regulation",
+        "self-mastery"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Distance creates clarity.",
+      "mythology_key": "Markandeya_Death"
+    },
+    {
+      "id": "14.24",
+      "chapter": 14,
+      "verse": 24,
+      "sanskrit": "समदुःखसुखः स्वस्थः",
+      "transliteration": "Sama-duḥkha-sukhaḥ svasthaḥ",
+      "translation": "Steady through pleasure and pain.",
+      "context": "Equanimity described.",
+      "relevant_for": [
+        "emotional swings"
+      ],
+      "feeling": [
+        "balance"
+      ],
+      "explanation": "Stability arises from observation, not suppression.",
+      "mythology_key": "Sanjaya_Vision"
+    },
+    {
+      "id": "15.3",
+      "chapter": 15,
+      "verse": 3,
+      "sanskrit": "न रूपमस्येह तथोपलभ्यते",
+      "transliteration": "Na rūpam asyeha tathopalabhyate",
+      "translation": "Illusion appears solid until examined.",
+      "context": "Krishna explains misperception.",
+      "relevant_for": [
+        "false beliefs"
+      ],
+      "feeling": [
+        "insight"
+      ],
+      "explanation": "Inquiry dissolves confusion.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "15.5",
+      "chapter": 15,
+      "verse": 5,
+      "sanskrit": "निर्मानमोहा जितसङ्गदोषा",
+      "transliteration": "Nirmāna-mohā jita-saṅga-doṣā",
+      "translation": "Freedom grows as illusion and attachment fade.",
+      "context": "Krishna describes liberation.",
+      "relevant_for": [
+        "attachment release"
+      ],
+      "feeling": [
+        "lightness"
+      ],
+      "explanation": "Letting go restores energy.",
+      "mythology_key": "Krishna_Gopis_Departure"
+    },
+    {
+      "id": "15.7",
+      "chapter": 15,
+      "verse": 7,
+      "sanskrit": "ममैवांशो जीवलोके",
+      "transliteration": "Mamaivāṁśo jīva-loke",
+      "translation": "The individual carries a fragment of clarity.",
+      "context": "Krishna explains inner continuity.",
+      "relevant_for": [
+        "low self-worth",
+        "identity confusion"
+      ],
+      "feeling": [
+        "belonging"
+      ],
+      "explanation": "Worth is intrinsic, not earned.",
+      "mythology_key": "Krishna_Gita_Undelivered"
+    },
+    {
+      "id": "15.8",
+      "chapter": 15,
+      "verse": 8,
+      "sanskrit": "शरीरं यदवाप्नोति",
+      "transliteration": "Śarīraṁ yad avāpnoti",
+      "translation": "Identity shifts across change.",
+      "context": "Krishna explains continuity.",
+      "relevant_for": [
+        "identity transition"
+      ],
+      "feeling": [
+        "continuity"
+      ],
+      "explanation": "Change does not erase essence.",
+      "mythology_key": "Krishna_Ascension"
+    },
+    {
+      "id": "15.10",
+      "chapter": 15,
+      "verse": 10,
+      "sanskrit": "उत्क्रामन्तं स्थितं वापि",
+      "transliteration": "Utkramantaṁ sthitaṁ vāpi",
+      "translation": "Awareness notices transition.",
+      "context": "Krishna explains perception of change.",
+      "relevant_for": [
+        "life transitions"
+      ],
+      "feeling": [
+        "continuity"
+      ],
+      "explanation": "Noticing change reduces fear.",
+      "mythology_key": "Krishna_Ascension"
+    },
+    {
+      "id": "15.11",
+      "chapter": 15,
+      "verse": 11,
+      "sanskrit": "यतन्तो योगिनश्चैनं",
+      "transliteration": "Yatanto yoginaś cainaṁ",
+      "translation": "Effort refines perception.",
+      "context": "Krishna on disciplined seeing.",
+      "relevant_for": [
+        "practice fatigue"
+      ],
+      "feeling": [
+        "determination"
+      ],
+      "explanation": "Clarity responds to consistency.",
+      "mythology_key": "Krishna_Balarama_Education"
+    },
+    {
+      "id": "15.15",
+      "chapter": 15,
+      "verse": 15,
+      "sanskrit": "सर्वस्य चाहं हृदि सन्निविष्टो",
+      "transliteration": "Sarvasya cāhaṁ hṛdi sanniviṣṭo",
+      "translation": "Understanding arises from within.",
+      "context": "Krishna describes inner guidance.",
+      "relevant_for": [
+        "self-trust",
+        "inner confusion"
+      ],
+      "feeling": [
+        "reassurance"
+      ],
+      "explanation": "Insight is not imported from outside; it is uncovered internally.",
+      "mythology_key": "Sahadeva_Wisdom_Silence"
+    },
+    {
+      "id": "16.1",
+      "chapter": 16,
+      "verse": 1,
+      "sanskrit": "अभयं सत्त्वसंशुद्धिः",
+      "transliteration": "Abhayaṁ sattva-saṁśuddhiḥ",
+      "translation": "Fearlessness and inner purity.",
+      "context": "Divine qualities.",
+      "relevant_for": [
+        "self-growth",
+        "courage"
+      ],
+      "feeling": [
+        "confidence"
+      ],
+      "explanation": "Fearlessness grows from clarity, not aggression.",
+      "mythology_key": "Rama_Ravana"
+    },
+    {
+      "id": "16.2",
+      "chapter": 16,
+      "verse": 2,
+      "sanskrit": "अहिंसा सत्यमक्रोधः",
+      "transliteration": "Ahiṁsā satyam akrodhaḥ",
+      "translation": "Non-violence, truth, and restraint.",
+      "context": "Ethical foundations.",
+      "relevant_for": [
+        "moral clarity",
+        "anger management"
+      ],
+      "feeling": [
+        "calm"
+      ],
+      "explanation": "Ethics stabilize the mind.",
+      "mythology_key": "Vidura_Wisdom"
+    },
+    {
+      "id": "16.3",
+      "chapter": 16,
+      "verse": 3,
+      "sanskrit": "तेजः क्षमा धृतिः शौचम्",
+      "transliteration": "Tejaḥ kṣamā dhṛtiḥ śaucam",
+      "translation": "Strength, patience, and inner cleanliness.",
+      "context": "Krishna lists stabilizing virtues.",
+      "relevant_for": [
+        "character building",
+        "resilience"
+      ],
+      "feeling": [
+        "steadiness"
+      ],
+      "explanation": "Resilience is a combination of strength and restraint.",
+      "mythology_key": "Duryodhana_Fall"
+    },
+    {
+      "id": "16.5",
+      "chapter": 16,
+      "verse": 5,
+      "sanskrit": "दैवी सम्पद्विमोक्षाय",
+      "transliteration": "Daivī sampad vimokṣāya",
+      "translation": "Constructive qualities lead toward freedom.",
+      "context": "Krishna contrasts inner tendencies.",
+      "relevant_for": [
+        "self-improvement"
+      ],
+      "feeling": [
+        "hope"
+      ],
+      "explanation": "Cultivated tendencies shape destiny.",
+      "mythology_key": "Kunti_Karna_Revelation"
+    },
+    {
+      "id": "16.6",
+      "chapter": 16,
+      "verse": 6,
+      "sanskrit": "द्वौ भूतसर्गौ लोकेऽस्मिन्",
+      "transliteration": "Dvau bhūta-sargau loke ’smin",
+      "translation": "Inner tendencies shape outcomes.",
+      "context": "Krishna contrasts constructive and destructive patterns.",
+      "relevant_for": [
+        "habit change"
+      ],
+      "feeling": [
+        "responsibility"
+      ],
+      "explanation": "Choice determines trajectory.",
+      "mythology_key": "Krishna_Jarasandha"
+    },
+    {
+      "id": "16.10",
+      "chapter": 16,
+      "verse": 10,
+      "sanskrit": "काममाश्रित्य दुष्पूरं",
+      "transliteration": "Kāmam āśritya duṣpūraṁ",
+      "translation": "Unrestrained desire multiplies suffering.",
+      "context": "Krishna warns against excess.",
+      "relevant_for": [
+        "compulsive pursuit"
+      ],
+      "feeling": [
+        "warning"
+      ],
+      "explanation": "Desire without limits destabilizes life.",
+      "mythology_key": "Krishna_Kamsa_End"
+    },
+    {
+      "id": "16.18",
+      "chapter": 16,
+      "verse": 18,
+      "sanskrit": "अहङ्कारं बलं दर्पं",
+      "transliteration": "Ahaṅkāraṁ balaṁ darpaṁ",
+      "translation": "Ego-driven power collapses inwardly.",
+      "context": "Krishna warns against arrogance.",
+      "relevant_for": [
+        "power misuse"
+      ],
+      "feeling": [
+        "warning"
+      ],
+      "explanation": "Unchecked dominance breeds instability.",
+      "mythology_key": "Duryodhana_Fall"
+    },
+    {
+      "id": "16.21",
+      "chapter": 16,
+      "verse": 21,
+      "sanskrit": "त्रिविधं नरकस्येदं",
+      "transliteration": "Trividhaṁ narakasyedaṁ",
+      "translation": "Desire, anger, and greed destroy clarity.",
+      "context": "Krishna warns about destructive impulses.",
+      "relevant_for": [
+        "impulsivity",
+        "anger issues"
+      ],
+      "feeling": [
+        "agitation"
+      ],
+      "explanation": "Unchecked impulses erode judgment.",
+      "mythology_key": "Krishna_Kaliya"
+    },
+    {
+      "id": "16.24",
+      "chapter": 16,
+      "verse": 24,
+      "sanskrit": "तस्माच्छास्त्रं प्रमाणं",
+      "transliteration": "Tasmāc chāstraṁ pramāṇaṁ",
+      "translation": "Let clarity guide impulse.",
+      "context": "Discipline over instinct.",
+      "relevant_for": [
+        "impulsivity",
+        "poor decisions"
+      ],
+      "feeling": [
+        "restraint"
+      ],
+      "explanation": "Structure protects intention.",
+      "mythology_key": "Ashwatthama_Night"
+    },
+    {
+      "id": "17.3",
+      "chapter": 17,
+      "verse": 3,
+      "sanskrit": "श्रद्धामयोऽयं पुरुषो",
+      "transliteration": "Śraddhā-mayo ’yaṁ puruṣo",
+      "translation": "A person becomes what they trust.",
+      "context": "Krishna explains belief shaping character.",
+      "relevant_for": [
+        "identity formation"
+      ],
+      "feeling": [
+        "reflection"
+      ],
+      "explanation": "Repeated trust hardens into identity.",
+      "mythology_key": "Kunti_Karna_Revelation"
+    },
+    {
+      "id": "17.5",
+      "chapter": 17,
+      "verse": 5,
+      "sanskrit": "अशास्त्रविहितं घोरं",
+      "transliteration": "Aśāstra-vihitaṁ ghoraṁ",
+      "translation": "Self-harm in the name of belief is distortion.",
+      "context": "Krishna warns against misguided discipline.",
+      "relevant_for": [
+        "extremism",
+        "self-punishment"
+      ],
+      "feeling": [
+        "confusion"
+      ],
+      "explanation": "Suffering is not proof of truth.",
+      "mythology_key": "Karna_Charity"
+    },
+    {
+      "id": "17.11",
+      "chapter": 17,
+      "verse": 11,
+      "sanskrit": "अफलाकाङ्क्षिभिर्यज्ञो",
+      "transliteration": "Aphalākāṅkṣibhir yajño",
+      "translation": "Actions done without expectation remain pure.",
+      "context": "Krishna defines intention.",
+      "relevant_for": [
+        "burnout prevention"
+      ],
+      "feeling": [
+        "ease"
+      ],
+      "explanation": "Expectation contaminates effort.",
+      "mythology_key": "Krishna_Duryodhana_Choice"
+    },
+    {
+      "id": "17.14",
+      "chapter": 17,
+      "verse": 14,
+      "sanskrit": "देवद्विजगुरुप्राज्ञपूजनं",
+      "transliteration": "Deva-dvija-guru-prājña-pūjanaṁ",
+      "translation": "Respect stabilizes character.",
+      "context": "Krishna explains discipline.",
+      "relevant_for": [
+        "interpersonal conflict"
+      ],
+      "feeling": [
+        "respect"
+      ],
+      "explanation": "Reverence regulates ego.",
+      "mythology_key": "Krishna_Balarama_Rohini"
+    },
+    {
+      "id": "17.16",
+      "chapter": 17,
+      "verse": 16,
+      "sanskrit": "मनःप्रसादः सौम्यत्वं",
+      "transliteration": "Manaḥ-prasādaḥ saumyatvaṁ",
+      "translation": "Mental calm and gentleness.",
+      "context": "Inner discipline.",
+      "relevant_for": [
+        "emotional balance",
+        "self-care"
+      ],
+      "feeling": [
+        "peace"
+      ],
+      "explanation": "Gentleness is strength directed inward.",
+      "mythology_key": "Krishna_Sudama"
+    },
+    {
+      "id": "17.17",
+      "chapter": 17,
+      "verse": 17,
+      "sanskrit": "श्रद्धया परया तप्तं",
+      "transliteration": "Śraddhayā parayā taptaṁ",
+      "translation": "Discipline guided by trust heals.",
+      "context": "Krishna explains constructive discipline.",
+      "relevant_for": [
+        "self-improvement"
+      ],
+      "feeling": [
+        "trust"
+      ],
+      "explanation": "Gentle discipline restores strength.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "17.20",
+      "chapter": 17,
+      "verse": 20,
+      "sanskrit": "दातव्यमिति यद्दानं",
+      "transliteration": "Dātavyam iti yad dānaṁ",
+      "translation": "Giving is healthiest when done without expectation.",
+      "context": "Krishna defines pure generosity.",
+      "relevant_for": [
+        "people-pleasing",
+        "boundary issues"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "True giving preserves dignity on both sides.",
+      "mythology_key": "Karna_Charity"
+    },
+    {
+      "id": "18.11",
+      "chapter": 18,
+      "verse": 11,
+      "sanskrit": "न हि देहभृता शक्यं",
+      "transliteration": "Na hi deha-bhṛtā śakyaṁ",
+      "translation": "Renunciation is inward, not physical.",
+      "context": "Clarifying renunciation.",
+      "relevant_for": [
+        "confusion about detachment"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Letting go is mental, not external.",
+      "mythology_key": "Bhishma_Vow"
+    },
+    {
+      "id": "18.17",
+      "chapter": 18,
+      "verse": 17,
+      "sanskrit": "यस्य नाहंकृतो भावो",
+      "transliteration": "Yasya nāhaṁ-kṛto bhāvo",
+      "translation": "Freedom from ego reduces harm.",
+      "context": "Krishna on non-identification.",
+      "relevant_for": [
+        "ego conflict"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Reduced ego lowers friction.",
+      "mythology_key": "Krishna_Balarama_Divergence"
+    },
+    {
+      "id": "18.19",
+      "chapter": 18,
+      "verse": 19,
+      "sanskrit": "ज्ञानं कर्म च कर्ता च",
+      "transliteration": "Jñānaṁ karma ca kartā ca",
+      "translation": "Understanding, action, and actor are interconnected.",
+      "context": "Krishna explains components of action.",
+      "relevant_for": [
+        "responsibility"
+      ],
+      "feeling": [
+        "integration"
+      ],
+      "explanation": "Ownership clarifies outcomes.",
+      "mythology_key": "Krishna_Shantanu_Ganga"
+    },
+    {
+      "id": "18.23",
+      "chapter": 18,
+      "verse": 23,
+      "sanskrit": "नियतं सङ्गरहितम्",
+      "transliteration": "Niyataṁ saṅga-rahitam",
+      "translation": "Disciplined action without attachment.",
+      "context": "Krishna defines balanced work.",
+      "relevant_for": [
+        "burnout prevention"
+      ],
+      "feeling": [
+        "balance"
+      ],
+      "explanation": "Consistency beats intensity.",
+      "mythology_key": "Krishna_Balarama_Education"
+    },
+    {
+      "id": "18.26",
+      "chapter": 18,
+      "verse": 26,
+      "sanskrit": "मुक्तसङ्गोऽनहंवादी",
+      "transliteration": "Mukta-saṅgo ’nahaṁ-vādī",
+      "translation": "Free from ego, steady in effort.",
+      "context": "Qualities of sustainable action.",
+      "relevant_for": [
+        "ego issues",
+        "teamwork"
+      ],
+      "feeling": [
+        "steadiness"
+      ],
+      "explanation": "Ego drains energy from work.",
+      "mythology_key": "Duryodhana_Fall"
+    },
+    {
+      "id": "18.30",
+      "chapter": 18,
+      "verse": 30,
+      "sanskrit": "प्रवृत्तिं च निवृत्तिं च",
+      "transliteration": "Pravṛttiṁ ca nivṛttiṁ ca",
+      "translation": "Knowing when to act and when to refrain.",
+      "context": "Discerning intelligence.",
+      "relevant_for": [
+        "decision making",
+        "burnout"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Wisdom is timing, not intensity.",
+      "mythology_key": "Balarama_Withdrawal"
+    },
+    {
+      "id": "18.32",
+      "chapter": 18,
+      "verse": 32,
+      "sanskrit": "अधर्मं धर्ममिति या",
+      "transliteration": "Adharmaṁ dharmam iti yā",
+      "translation": "Confusion mistakes harm for good.",
+      "context": "Krishna warns against distorted judgment.",
+      "relevant_for": [
+        "rationalizing harm"
+      ],
+      "feeling": [
+        "unease"
+      ],
+      "explanation": "Clarity requires honest self-examination.",
+      "mythology_key": "Ashwatthama_Night"
+    },
+    {
+      "id": "18.33",
+      "chapter": 18,
+      "verse": 33,
+      "sanskrit": "धृत्या यया धारयते",
+      "transliteration": "Dhṛtyā yayā dhārayate",
+      "translation": "Sustainable resolve holds steady.",
+      "context": "Krishna defines constructive perseverance.",
+      "relevant_for": [
+        "long-term effort"
+      ],
+      "feeling": [
+        "determination"
+      ],
+      "explanation": "Endurance grows from clarity, not force.",
+      "mythology_key": "Parikshit_Curse"
+    },
+    {
+      "id": "18.35",
+      "chapter": 18,
+      "verse": 35,
+      "sanskrit": "यया स्वप्नं भयं शोकं",
+      "transliteration": "Yayā svapnaṁ bhayaṁ śokaṁ",
+      "translation": "Clinging to fear weakens resolve.",
+      "context": "Krishna contrasts unstable perseverance.",
+      "relevant_for": [
+        "anxiety loops"
+      ],
+      "feeling": [
+        "fear"
+      ],
+      "explanation": "Fear-fed effort collapses under stress.",
+      "mythology_key": "Gandhari_Blindfold"
+    },
+    {
+      "id": "18.36",
+      "chapter": 18,
+      "verse": 36,
+      "sanskrit": "सुखं त्विदानीं त्रिविधं",
+      "transliteration": "Sukhaṁ tv idānīṁ trividhaṁ",
+      "translation": "Some comforts mature into peace.",
+      "context": "Krishna classifies happiness.",
+      "relevant_for": [
+        "short-term pleasure vs growth"
+      ],
+      "feeling": [
+        "discernment"
+      ],
+      "explanation": "Immediate ease is not always beneficial.",
+      "mythology_key": "Krishna_Muchukunda"
+    },
+    {
+      "id": "18.37",
+      "chapter": 18,
+      "verse": 37,
+      "sanskrit": "यत्तदग्रे विषमिव",
+      "transliteration": "Yat tad agre viṣam iva",
+      "translation": "What feels bitter first may heal later.",
+      "context": "Krishna on long-term well-being.",
+      "relevant_for": [
+        "discipline resistance"
+      ],
+      "feeling": [
+        "reluctance"
+      ],
+      "explanation": "Growth often begins uncomfortably.",
+      "mythology_key": "Krishna_Muchukunda"
+    },
+    {
+      "id": "18.48",
+      "chapter": 18,
+      "verse": 48,
+      "sanskrit": "सहजं कर्म कौन्तेय",
+      "transliteration": "Sahajaṁ karma kaunteya",
+      "translation": "Every role has imperfections.",
+      "context": "Krishna encourages realistic engagement.",
+      "relevant_for": [
+        "perfectionism"
+      ],
+      "feeling": [
+        "acceptance"
+      ],
+      "explanation": "Progress includes imperfection.",
+      "mythology_key": "Arjuna_Agni_Khanda"
+    },
+    {
+      "id": "18.49",
+      "chapter": 18,
+      "verse": 49,
+      "sanskrit": "असक्तबुद्धिः सर्वत्र",
+      "transliteration": "Asakta-buddhiḥ sarvatra",
+      "translation": "Detached focus leads to completion.",
+      "context": "Krishna describes mature action.",
+      "relevant_for": [
+        "completion anxiety"
+      ],
+      "feeling": [
+        "focus"
+      ],
+      "explanation": "Non-attachment sustains effort.",
+      "mythology_key": "Krishna_Akrura"
+    },
+    {
+      "id": "18.50",
+      "chapter": 18,
+      "verse": 50,
+      "sanskrit": "सिद्धिं प्राप्तो यथा ब्रह्म",
+      "transliteration": "Siddhiṁ prāpto yathā brahma",
+      "translation": "Completion comes through disciplined alignment.",
+      "context": "Krishna explains how maturity is reached.",
+      "relevant_for": [
+        "long-term growth",
+        "finishing strong"
+      ],
+      "feeling": [
+        "fulfillment"
+      ],
+      "explanation": "Completion is not sudden—it is the result of sustained, balanced effort.",
+      "mythology_key": "Krishna_Akrura"
+    },
+    {
+      "id": "18.51",
+      "chapter": 18,
+      "verse": 51,
+      "sanskrit": "बुद्ध्या विशुद्धया युक्तो",
+      "transliteration": "Buddhyā viśuddhayā yukto",
+      "translation": "Clear understanding steadies action.",
+      "context": "Krishna details inner discipline.",
+      "relevant_for": [
+        "mental clutter",
+        "decision fatigue"
+      ],
+      "feeling": [
+        "clarity"
+      ],
+      "explanation": "Clarity simplifies complexity and conserves energy.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "18.52",
+      "chapter": 18,
+      "verse": 52,
+      "sanskrit": "विविक्तसेवी लघ्वाशी",
+      "transliteration": "Vivikta-sevī laghv-āśī",
+      "translation": "Simplicity supports stability.",
+      "context": "Krishna describes supportive habits.",
+      "relevant_for": [
+        "overstimulation",
+        "burnout recovery"
+      ],
+      "feeling": [
+        "ease"
+      ],
+      "explanation": "Reduced input restores internal balance.",
+      "mythology_key": "Krishna_Balarama_Rohini"
+    },
+    {
+      "id": "18.53",
+      "chapter": 18,
+      "verse": 53,
+      "sanskrit": "अहंकारं बलं दर्पं",
+      "transliteration": "Ahaṅkāraṁ balaṁ darpaṁ",
+      "translation": "Letting go of ego stabilizes strength.",
+      "context": "Krishna warns against inner rigidity.",
+      "relevant_for": [
+        "ego burnout",
+        "power struggles"
+      ],
+      "feeling": [
+        "humility"
+      ],
+      "explanation": "Strength lasts longer when ego is light.",
+      "mythology_key": "Bheema_Baka"
+    },
+    {
+      "id": "18.54",
+      "chapter": 18,
+      "verse": 54,
+      "sanskrit": "ब्रह्मभूतः प्रसन्नात्मा",
+      "transliteration": "Brahma-bhūtaḥ prasannātmā",
+      "translation": "Inner peace follows integration.",
+      "context": "Krishna describes settled clarity.",
+      "relevant_for": [
+        "inner calm",
+        "emotional integration"
+      ],
+      "feeling": [
+        "peace"
+      ],
+      "explanation": "When effort and understanding align, calm arises naturally.",
+      "mythology_key": "Yudhishthira_Dog"
+    },
+    {
+      "id": "18.55",
+      "chapter": 18,
+      "verse": 55,
+      "sanskrit": "भक्त्या मामभिजानाति",
+      "transliteration": "Bhaktyā mām abhijānāti",
+      "translation": "Connection deepens understanding.",
+      "context": "Krishna explains experiential knowing.",
+      "relevant_for": [
+        "emotional understanding"
+      ],
+      "feeling": [
+        "connection"
+      ],
+      "explanation": "Understanding matures through relationship, not abstraction.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "18.56",
+      "chapter": 18,
+      "verse": 56,
+      "sanskrit": "सर्वकर्माण्यपि सदा",
+      "transliteration": "Sarva-karmāṇy api sadā",
+      "translation": "Engagement without fixation sustains balance.",
+      "context": "Krishna reassures continued action.",
+      "relevant_for": [
+        "work-life balance"
+      ],
+      "feeling": [
+        "stability"
+      ],
+      "explanation": "Detachment protects energy while allowing participation.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "18.57",
+      "chapter": 18,
+      "verse": 57,
+      "sanskrit": "चेतसा सर्वकर्माणि",
+      "transliteration": "Cetasā sarva-karmāṇi",
+      "translation": "Centered awareness organizes action.",
+      "context": "Krishna encourages mental anchoring.",
+      "relevant_for": [
+        "overwhelm",
+        "multitasking stress"
+      ],
+      "feeling": [
+        "grounded"
+      ],
+      "explanation": "Focus reduces fragmentation.",
+      "mythology_key": "Krishna_Akrura"
+    },
+    {
+      "id": "18.58",
+      "chapter": 18,
+      "verse": 58,
+      "sanskrit": "मच्चित्तः सर्वदुर्गाणि",
+      "transliteration": "Mac-cittaḥ sarva-durgāṇi",
+      "translation": "Centered awareness navigates obstacles.",
+      "context": "Krishna reassures Arjuna.",
+      "relevant_for": [
+        "fear of failure"
+      ],
+      "feeling": [
+        "confidence"
+      ],
+      "explanation": "Focus steadies execution.",
+      "mythology_key": "Subhadra_Abduction"
+    },
+    {
+      "id": "18.59",
+      "chapter": 18,
+      "verse": 59,
+      "sanskrit": "यदहंकारमाश्रित्य",
+      "transliteration": "Yad ahaṅkāram āśritya",
+      "translation": "Ego-based refusal increases friction.",
+      "context": "Krishna warns against stubborn resistance.",
+      "relevant_for": [
+        "rigidity",
+        "defensiveness"
+      ],
+      "feeling": [
+        "warning"
+      ],
+      "explanation": "Resistance rooted in ego amplifies difficulty.",
+      "mythology_key": "Krishna_Syamantaka"
+    },
+    {
+      "id": "18.60",
+      "chapter": 18,
+      "verse": 60,
+      "sanskrit": "स्वभावजेन कौन्तेय",
+      "transliteration": "Svabhāva-jena kaunteya",
+      "translation": "Nature eventually asserts itself.",
+      "context": "Krishna explains innate tendencies.",
+      "relevant_for": [
+        "identity conflict"
+      ],
+      "feeling": [
+        "acceptance"
+      ],
+      "explanation": "Alignment reduces internal resistance.",
+      "mythology_key": "Arjuna_Urvashi_Curse"
+    },
+    {
+      "id": "18.61",
+      "chapter": 18,
+      "verse": 61,
+      "sanskrit": "ईश्वरः सर्वभूतानां",
+      "transliteration": "Īśvaraḥ sarva-bhūtānāṁ",
+      "translation": "A larger order shapes movement.",
+      "context": "Krishna describes systemic motion.",
+      "relevant_for": [
+        "control anxiety"
+      ],
+      "feeling": [
+        "surrender"
+      ],
+      "explanation": "Recognizing structure reduces personal burden.",
+      "mythology_key": "Krishna_Radha_Separation"
+    },
+    {
+      "id": "18.62",
+      "chapter": 18,
+      "verse": 62,
+      "sanskrit": "तमेव शरणं गच्छ",
+      "transliteration": "Tam eva śaraṇaṁ gaccha",
+      "translation": "Seek alignment rather than control.",
+      "context": "Krishna invites grounded trust.",
+      "relevant_for": [
+        "decision overload"
+      ],
+      "feeling": [
+        "trust"
+      ],
+      "explanation": "Alignment replaces anxiety-driven control.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "18.63",
+      "chapter": 18,
+      "verse": 63,
+      "sanskrit": "इति ते ज्ञानमाख्यातं",
+      "transliteration": "Iti te jñānam ākhyātaṁ",
+      "translation": "Wisdom is offered, choice remains yours.",
+      "context": "Krishna respects autonomy.",
+      "relevant_for": [
+        "decision ownership"
+      ],
+      "feeling": [
+        "agency"
+      ],
+      "explanation": "Guidance empowers; it does not replace choice.",
+      "mythology_key": "Yudhishthira_Ashwamedha"
+    },
+    {
+      "id": "18.64",
+      "chapter": 18,
+      "verse": 64,
+      "sanskrit": "सर्वगुह्यतमं भूयः",
+      "transliteration": "Sarva-guhyatamaṁ bhūyaḥ",
+      "translation": "The most personal guidance is shared carefully.",
+      "context": "Krishna emphasizes readiness.",
+      "relevant_for": [
+        "readiness for insight"
+      ],
+      "feeling": [
+        "attention"
+      ],
+      "explanation": "Depth requires trust and timing.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "18.65",
+      "chapter": 18,
+      "verse": 65,
+      "sanskrit": "मन्मना भव मद्भक्तो",
+      "transliteration": "Man-manā bhava mad-bhakto",
+      "translation": "Let focus and connection guide action.",
+      "context": "Krishna summarizes practical alignment.",
+      "relevant_for": [
+        "scattered focus"
+      ],
+      "feeling": [
+        "devotion"
+      ],
+      "explanation": "Sustained focus simplifies life.",
+      "mythology_key": "Krishna_Radha_Separation"
+    },
+    {
+      "id": "18.66",
+      "chapter": 18,
+      "verse": 66,
+      "sanskrit": "सर्वधर्मान्परित्यज्य",
+      "transliteration": "Sarva-dharmān parityajya",
+      "translation": "Release rigid identities and rest in clarity.",
+      "context": "Krishna’s concluding guidance.",
+      "relevant_for": [
+        "existential doubt",
+        "over-identification"
+      ],
+      "feeling": [
+        "relief"
+      ],
+      "explanation": "Surrender here means letting go of false control, not responsibility.",
+      "mythology_key": "Rama_Ravana"
+    },
+    {
+      "id": "18.71",
+      "chapter": 18,
+      "verse": 71,
+      "sanskrit": "श्रद्धावाननसूयश्च",
+      "transliteration": "Śraddhāvān anasūyaś ca",
+      "translation": "Respectful listening enables insight.",
+      "context": "Krishna describes receptivity.",
+      "relevant_for": [
+        "learning posture"
+      ],
+      "feeling": [
+        "openness"
+      ],
+      "explanation": "Receptivity precedes understanding.",
+      "mythology_key": "Krishna_Shabari"
+    },
+    {
+      "id": "18.72",
+      "chapter": 18,
+      "verse": 72,
+      "sanskrit": "कच्चिदेतच्छ्रुतं पार्थ",
+      "transliteration": "Kaccid etac chrutaṁ pārtha",
+      "translation": "Has your confusion been addressed?",
+      "context": "Krishna checks Arjuna’s integration.",
+      "relevant_for": [
+        "integration after learning"
+      ],
+      "feeling": [
+        "reflection"
+      ],
+      "explanation": "Understanding must be absorbed, not just heard.",
+      "mythology_key": "Krishna_Uddhava_Message"
+    },
+    {
+      "id": "18.73",
+      "chapter": 18,
+      "verse": 73,
+      "sanskrit": "नष्टो मोहः स्मृतिर्लब्धा",
+      "transliteration": "Naṣṭo mohaḥ smṛtir labdhā",
+      "translation": "Confusion is gone; clarity restored.",
+      "context": "Arjuna’s final response.",
+      "relevant_for": [
+        "resolution after doubt"
+      ],
+      "feeling": [
+        "confidence"
+      ],
+      "explanation": "Integration replaces hesitation.",
+      "mythology_key": "Krishna_Bhishma_Arrowbed"
+    }
+  ]
+}
